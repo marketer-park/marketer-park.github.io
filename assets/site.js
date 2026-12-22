@@ -30,6 +30,19 @@ var SITE = {
   });
 })();
 
+/* ---------- 폰 화면 상단 문의 버튼 ----------
+   폰에서는 메뉴가 접혀 문의 버튼이 보이지 않으므로 메뉴 아이콘 옆에 따로 둡니다. */
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var cta = document.querySelector('.nav .cta');
+  if (!btn || !cta || document.querySelector('#diagnosis-form') || /thanks\.html/.test(location.pathname)) return;
+  var a = document.createElement('a');
+  a.className = 'cta-mobile';
+  a.href = cta.getAttribute('href');
+  a.textContent = '무료 진단';
+  btn.parentNode.insertBefore(a, btn);
+})();
+
 /* ---------- 스크롤 등장 효과 ---------- */
 (function () {
   var items = document.querySelectorAll('.reveal');
