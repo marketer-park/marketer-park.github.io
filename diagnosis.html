@@ -166,7 +166,7 @@
             <p><strong>1.</strong> 아래 폼으로 기본 정보를 남겨주세요.<br>
             <strong>2.</strong> 영업일 기준 2일 안에 회신드립니다.<br>
             <strong>3.</strong> 계정 열람 권한을 뷰어(읽기 전용)로 받습니다.<br>
-            <strong>4.</strong> 3~5일 내 진단 문서를 보내드립니다.</p>
+            <strong>4.</strong> 3~5일 내 진단 문서를 보내드립니다. <a href="sample-report.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">진단서 견본 보기</a></p>
           </div>
 
           <p style="font-size:13px;color:var(--muted-2);margin-top:22px;line-height:1.7;">
@@ -236,8 +236,15 @@
 
             <label class="consent">
               <input type="checkbox" required>
-              <span>진단 회신을 위해 입력한 정보가 수집·이용되는 데 동의합니다. 목적 달성 후 파기하며 제3자에게 제공하지 않습니다.</span>
+              <span>아래 내용을 확인했으며, 개인정보 수집·이용에 동의합니다. (필수)</span>
             </label>
+            <dl class="consent-detail">
+              <div><dt>목적</dt><dd>광고 진단 신청 확인과 회신, 진단 진행</dd></div>
+              <div><dt>항목</dt><dd>업체명·담당자, 연락처(필수) / 업종, 월 광고 예산, 집행 채널, 문의 내용(선택) / 신청 페이지 주소와 직전 방문 주소(자동)</dd></div>
+              <div><dt>보유 기간</dt><dd>진단과 회신이 끝날 때까지. 이후 지체 없이 파기합니다</dd></div>
+              <div><dt>거부 권리</dt><dd>동의하지 않으실 수 있으며, 이 경우 신청서 접수는 어렵습니다</dd></div>
+            </dl>
+            <p class="hint">신청 내용은 Google 서비스를 통해 접수·보관하며, 제3자에게 판매하거나 제공하지 않습니다.</p>
 
             <button class="btn" type="submit">진단 신청하기 <span class="arw">→</span></button>
             <p id="form-status" style="font-size:13px;margin-top:16px;line-height:1.7;" role="status" aria-live="polite"></p>
