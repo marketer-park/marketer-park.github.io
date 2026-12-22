@@ -8,6 +8,9 @@ var SITE = {
   // 문의를 받을 이메일 (전송 실패 시 안내용으로 표시됩니다)
   email: 'sw.park@oreummate.co.kr',
 
+  // 공개 연락처 (카카오톡 오픈채팅)
+  kakao: 'https://open.kakao.com/me/marketer_park',
+
   // ▼▼▼ 여기에 구글 앱스크립트 배포 주소를 붙여넣으세요 ▼▼▼
   // 형태: https://script.google.com/macros/s/AKfycb.....(긴 문자열)...../exec
   // 비워두면 자동으로 메일 앱이 열리는 방식으로 작동합니다.
@@ -173,7 +176,8 @@ var SITE = {
         lock(false);
         say('전송에 실패했습니다. <a href="mailto:' + SITE.email +
             '" style="color:#96421F;text-decoration:underline;">' + SITE.email +
-            '</a> 로 보내주시면 동일하게 접수됩니다.', 'bad');
+            '</a> 또는 <a href="' + SITE.kakao + '" target="_blank" rel="noopener"' +
+            ' style="color:#96421F;text-decoration:underline;">카카오톡</a>으로 보내주시면 동일하게 확인합니다.', 'bad');
       });
   });
 })();

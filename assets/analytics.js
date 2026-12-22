@@ -38,13 +38,14 @@ window.trackLead = function (detail) {
   } catch (e) {}
 };
 
-/* 문의 동선 측정 — 진단 페이지로 가는 클릭과 신청서 작성 시작 (입력 내용은 보내지 않습니다) */
+/* 문의 동선 측정 — 진단 페이지·카카오톡으로 가는 클릭과 신청서 작성 시작 (입력 내용은 보내지 않습니다) */
 document.addEventListener('click', function (e) {
   var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
   if (!a) return;
   var href = a.getAttribute('href') || '';
   var name = /diagnosis\.html/.test(href) ? 'diagnosis_cta_click'
-           : /sample-report\.html/.test(href) ? 'sample_report_click' : '';
+           : /sample-report\.html/.test(href) ? 'sample_report_click'
+           : /open\.kakao\.com/.test(href) ? 'kakao_click' : '';
   if (!name) return;
   var area = a.closest('header') ? 'header' : a.closest('.hero') ? 'hero'
            : a.closest('footer') ? 'footer' : 'body';

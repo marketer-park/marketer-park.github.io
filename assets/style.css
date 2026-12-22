@@ -453,3 +453,8 @@ section[id] { scroll-margin-top: 84px; }
   .prose { font-size: 16px; }
   .site-footer { margin-top: 64px; }
 }
+
+/* 카카오톡 문의 (2026-12-22) */
+.foot-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-note a, .kakao-alt a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.kakao-alt { font-size: 14px; color: var(--muted); margin: 0 0 26px; }
