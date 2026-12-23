@@ -44,7 +44,6 @@ document.addEventListener('click', function (e) {
   if (!a) return;
   var href = a.getAttribute('href') || '';
   var name = /diagnosis\.html/.test(href) ? 'diagnosis_cta_click'
-           : /sample-report\.html/.test(href) ? 'sample_report_click'
            : /open\.kakao\.com/.test(href) ? 'kakao_click' : '';
   if (!name) return;
   var area = a.closest('header') ? 'header' : a.closest('.hero') ? 'hero'
