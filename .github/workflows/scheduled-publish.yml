@@ -3,6 +3,8 @@ name: 예약 글 발행
 on:
   schedule:
     - cron: '0 0 * * *'   # 매일 한국 시간 오전 9시 (GitHub 사정으로 늦어질 수 있음)
+    - cron: '23 1 * * *'  # 예비 실행 10:23 (이미 발행됐으면 아무것도 안 함)
+    - cron: '41 3 * * *'  # 예비 실행 12:41
   workflow_dispatch:
 
 permissions:
