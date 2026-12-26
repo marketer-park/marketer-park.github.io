@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="online-store-business-info", num="168", cat="이커머스", date="2027-07-20", read_min=5,
+slug="online-store-business-info", num="168", cat="업종별", date="2027-07-20", read_min=5,
 title="온라인 쇼핑몰·스토어, 사업자 정보와 거래 조건 표시부터",
 description="온라인으로 파는 사업자가 광고 전에 확인할 표시 의무를 정리했습니다. 사업자 신원 정보, 거래 조건, 청약철회 안내, 위반 시 제재, 점검 순서를 전자상거래법 기준으로 담았습니다.",
 og_desc="광고로 데려온 손님은 쇼핑몰 아래쪽 사업자 정보부터 확인합니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="medical-device-ads", num="174", cat="이커머스", date="2027-07-28", read_min=6,
+slug="medical-device-ads", num="174", cat="업종별", date="2027-07-28", read_min=6,
 title="의료기기 온라인광고, 자율심의와 금지 유형부터 확인하세요",
 description="안마기, 혈압계, 보청기, 렌즈처럼 의료기기를 온라인으로 광고하기 전에 확인할 것을 정리했습니다. 자율심의, 금지되는 광고 유형, 사용 후기와 전후 비교, 공산품과의 구분, 문구 점검을 식약처 안내 기준으로 담았습니다.",
 og_desc="의료기기 광고는 자율심의를 거치고 금지 유형을 피해야 합니다.",

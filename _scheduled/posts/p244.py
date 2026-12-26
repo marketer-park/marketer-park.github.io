@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-url-inspection", num="244", cat="분석", date="2027-11-15", read_min=4,
+slug="search-console-url-inspection", num="244", cat="측정·분석", date="2027-11-15", read_min=4,
 title="페이지 하나가 구글에 어떻게 보이는지, 서치 콘솔 URL 검사",
 description="구글 서치 콘솔 URL 검사 도구를 정리했습니다. 색인된 정보, 실시간 테스트, 색인 생성 요청, 표준 URL, 페이지를 고친 뒤 순서를 구글 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="광고용 새 페이지를 만들었거나 고쳤다면, URL 검사로 구글이 보는 모습을 확인할 수 있습니다.",

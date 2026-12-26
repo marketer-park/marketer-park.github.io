@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="eco-claims-greenwashing", num="171", cat="이커머스", date="2027-07-23", read_min=6,
+slug="eco-claims-greenwashing", num="171", cat="업종별", date="2027-07-23", read_min=6,
 title="‘친환경’, ‘에코’ 광고 문구, 그린워싱으로 보이지 않게",
 description="친환경 제품을 광고할 때 확인할 것을 정리했습니다. 포괄적 표현, 부분 개선, 전과정 관점, 제한 사항 표시, 근거 자료와 사전 검토를 2026년 11월 공정위·기후에너지환경부 환경성 표시·광고 가이드라인 기준으로 담았습니다.",
 og_desc="‘친환경’ 한 단어에도 근거와 개선 범위가 필요합니다.",

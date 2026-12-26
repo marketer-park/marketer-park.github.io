@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-search-console-link", num="213", cat="분석", date="2027-09-28", read_min=4,
+slug="ga4-search-console-link", num="213", cat="측정·분석", date="2027-09-28", read_min=4,
 title="GA4에 서치 콘솔 연결하기, 검색어와 방문 행동을 함께 보기",
 description="GA4와 구글 서치 콘솔을 연결하는 법을 정리했습니다. 연결하면 보이는 것, 필요한 권한, 연결 순서, 보고서 게시, 데이터 지연을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="광고 없이 들어온 검색어와 그 손님의 행동을 GA4에서 함께 볼 수 있습니다.",

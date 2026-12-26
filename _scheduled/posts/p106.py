@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="real-estate-agency-ads", num="106", cat="부동산", date="2027-10-12", read_min=7,
+slug="real-estate-agency-ads", num="106", cat="업종별", date="2027-10-12", read_min=7,
 title="공인중개사무소 온라인광고, 시작 전 확인할 5가지",
 description="공인중개사무소가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 표시·광고 명시사항, 부당한 표시·광고 금지, 매물 광고와 사무소 광고 나누기, 지역 전문성 보여 주기, 문의 응대를 담았습니다.",
 og_desc="중개 광고는 명시사항과 실제 매물이 먼저입니다.",

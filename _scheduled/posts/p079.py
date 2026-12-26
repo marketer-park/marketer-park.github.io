@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="kakao-channel-basics", num="079", cat="카카오", date="2027-07-06", read_min=6,
+slug="kakao-channel-basics", num="079", cat="카카오·당근", date="2027-07-06", read_min=6,
 title="카카오톡 채널, 작은 가게가 먼저 해 둘 설정",
 description="작은 가게가 카카오톡 채널을 만들고 먼저 해 둘 설정을 카카오비즈니스 가이드 기준으로 정리했습니다. 채널 만들기, 프로필 정보, 공개와 검색 허용, 1:1 채팅, 친구 모으기, 메시지를 보낼 때 알아 둘 것을 담았습니다.",
 og_desc="채널은 만들기보다 찾을 수 있고 답할 수 있게 해 두는 것이 먼저입니다.",

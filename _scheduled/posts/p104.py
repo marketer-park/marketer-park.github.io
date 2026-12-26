@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="pension-stay-ads", num="104", cat="숙박", date="2027-10-05", read_min=7,
+slug="pension-stay-ads", num="104", cat="업종별", date="2027-10-05", read_min=7,
 title="펜션·민박·소규모 숙소 온라인광고, 시작 전 확인할 5가지",
 description="펜션, 민박, 소규모 숙소가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 숙박 영업 신고 확인, 예약 플랫폼과 직접 예약 나누기, 객실 정보와 사진, 가격과 취소 규정, 성수기와 비수기 광고를 담았습니다.",
 og_desc="숙소 광고는 사진과 실제가 같아야 다음 예약이 옵니다.",

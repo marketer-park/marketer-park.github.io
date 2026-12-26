@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="google-search-console-start", num="130", cat="홈페이지", date="2027-05-25", read_min=6,
+slug="google-search-console-start", num="130", cat="측정·분석", date="2027-05-25", read_min=6,
 title="구글 서치 콘솔, 홈페이지 등록하고 사이트맵 제출하기",
 description="구글 서치 콘솔에 홈페이지를 등록하고 사이트맵을 제출하는 법을 정리했습니다. 도메인 속성과 URL 접두어 속성, 소유권 확인, 사이트맵 제출과 상태, 먼저 볼 보고서, 오해하기 쉬운 점을 구글 공식 도움말 기준으로 담았습니다.",
 og_desc="서치 콘솔은 우리 홈페이지가 구글 검색에 어떻게 보이는지 알려 줍니다.",

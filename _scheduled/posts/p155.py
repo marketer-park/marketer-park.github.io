@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="cosmetics-ad-claims", num="155", cat="이커머스", date="2027-06-30", read_min=6,
+slug="cosmetics-ad-claims", num="155", cat="업종별", date="2027-06-30", read_min=6,
 title="화장품 광고 문구, 의약품처럼 보이지 않게 쓰는 법",
 description="화장품을 온라인으로 광고할 때 피해야 할 표현을 정리했습니다. 의약품 오인, 기능성 오인, 전문가 추천, 절대적 표현, 실증 자료를 화장품법과 시행규칙 기준으로 담았습니다.",
 og_desc="화장품 광고는 의약품·기능성 오인 표현부터 걸러냅니다.",

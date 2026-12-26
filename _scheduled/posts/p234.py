@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-create-events", num="234", cat="분석", date="2027-10-29", read_min=5,
+slug="ga4-create-events", num="234", cat="측정·분석", date="2027-10-29", read_min=5,
 title="코드 수정 없이 문의 완료 이벤트 만들기, GA4 이벤트 만들기",
 description="GA4 이벤트 만들기와 수정을 정리했습니다. 무엇을 할 수 있는지, 감사 페이지로 문의 이벤트 만드는 예시, 기존 이벤트 수정 시 주의, 한도와 제약을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="문의 후 감사 페이지가 열린다면, GA4 화면에서 바로 문의 완료 이벤트를 만들 수 있습니다.",

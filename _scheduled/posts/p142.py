@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="travel-agency-ads", num="142", cat="여행", date="2027-06-10", read_min=6,
+slug="travel-agency-ads", num="142", cat="업종별", date="2027-06-10", read_min=6,
 title="소규모 여행사 온라인광고, 시작 전 확인할 5가지",
 description="소규모 여행사가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 여행업 등록과 보증보험, 요금에 포함되는 것, 계약서와 일정표, 일정 변경 안내, 상품 광고 문구를 담았습니다.",
 og_desc="여행 상품 광고는 등록·보증보험과 포함 내역부터 보여 줍니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-page-indexing", num="238", cat="분석", date="2027-11-05", read_min=5,
+slug="search-console-page-indexing", num="238", cat="측정·분석", date="2027-11-05", read_min=5,
 title="새로 만든 페이지가 구글 검색에 안 나온다면, 페이지 색인 생성 보고서",
 description="구글 서치 콘솔 페이지 색인 생성 보고서를 정리했습니다. 무엇을 보여 주는지, 모든 페이지가 색인돼야 하는지, 자주 보는 사유, 고치고 확인하는 순서를 구글 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="중복·리디렉션 페이지는 색인되지 않는 것이 정상입니다. 중요한 페이지만 확인하면 됩니다.",

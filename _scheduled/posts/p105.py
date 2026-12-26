@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="tax-accounting-office-ads", num="105", cat="전문직", date="2027-10-08", read_min=7,
+slug="tax-accounting-office-ads", num="105", cat="업종별", date="2027-10-08", read_min=7,
 title="세무·회계·노무 사무소 온라인광고, 시작 전 확인할 5가지",
 description="세무·회계·노무 사무소가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 직종별 광고 규정 확인, 손님이 찾는 때, 수임료 표시, 근거 없는 성과·비교 표현, 상담 전환을 담았습니다.",
 og_desc="전문직 광고는 직종별 광고 규정부터 확인합니다.",

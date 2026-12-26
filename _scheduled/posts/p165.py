@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="online-course-ads", num="165", cat="교육", date="2027-07-14", read_min=6,
+slug="online-course-ads", num="165", cat="업종별", date="2027-07-14", read_min=6,
 title="온라인 강의·VOD 판매 광고, 환불 기준부터 보여 주세요",
 description="온라인 강의(VOD) 판매자가 광고 전에 확인할 것을 정리했습니다. 통신판매 정보 표시, 청약철회, 중도해지 환급, 광고와 실제 강의 일치, 맛보기 강의를 전자상거래법과 이러닝 표준약관 기준으로 담았습니다.",
 og_desc="강의 구매자는 환불 기준과 맛보기 강의를 보고 결정합니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="campsite-ads", num="141", cat="숙박", date="2027-06-09", read_min=6,
+slug="campsite-ads", num="141", cat="업종별", date="2027-06-09", read_min=6,
 title="캠핑장·글램핑장 온라인광고, 시작 전 확인할 5가지",
 description="캠핑장·글램핑장이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 야영장업 등록, 안전 정보, 사이트 정보, 예약과 취소, 계절 수요를 담았습니다.",
 og_desc="캠핑장 손님은 등록 여부와 안전 정보를 먼저 봅니다.",

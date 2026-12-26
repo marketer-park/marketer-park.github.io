@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="restaurant-origin-label", num="202", cat="외식", date="2027-09-08", read_min=5,
+slug="restaurant-origin-label", num="202", cat="업종별", date="2027-09-08", read_min=5,
 title="음식점 원산지 표시, 배달앱 메뉴까지 맞추세요",
 description="음식점과 카페가 원산지를 표시할 때 확인할 것을 정리했습니다. 대상 업소와 품목, 김치 표시 예, 배달앱, 영수증 보관, 위반 시 제재를 농수산물 원산지표시법과 찾기쉬운 생활법령정보 기준으로 담았습니다.",
 og_desc="쌀·고기·김치 원산지는 매장과 배달 메뉴 모두 표시 대상입니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-change-of-address", num="261", cat="분석", date="2027-12-08", read_min=4,
+slug="search-console-change-of-address", num="261", cat="측정·분석", date="2027-12-08", read_min=4,
 title="홈페이지 도메인을 옮길 때, 서치 콘솔 주소 변경 도구",
 description="구글 서치 콘솔 주소 변경 도구를 정리했습니다. 써야 할 때와 쓰지 않는 경우, 준비할 것, 진행 순서, 180일의 의미, 피해야 할 이전 방식을 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="도메인을 바꿀 때 구글에 새 주소를 알려 주는 도구입니다. http에서 https로 바꾸는 경우에는 쓰지 않습니다.",

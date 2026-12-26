@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="online-unit-price", num="198", cat="이커머스", date="2027-09-02", read_min=4,
+slug="online-unit-price", num="198", cat="업종별", date="2027-09-02", read_min=4,
 title="쿠팡·네이버 판매자라면, 단위가격 표시를 확인하세요",
 description="온라인 플랫폼 판매자에게 확대된 단위가격 표시를 정리했습니다. 무엇이 바뀌었는지, 대상, 판매자가 할 일, 묶음 상품 입력, 광고와의 관계를 2026년 4월 보도와 가격표시제 실시요령 기준으로 담았습니다.",
 og_desc="용량·중량·개수를 정확히 넣어야 단위가격이 제대로 보입니다.",

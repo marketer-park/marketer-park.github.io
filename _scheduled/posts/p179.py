@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="franchise-recruitment-ads", num="179", cat="가맹점", date="2027-08-04", read_min=6,
+slug="franchise-recruitment-ads", num="179", cat="업종별", date="2027-08-04", read_min=6,
 title="가맹점 모집 광고, 예상수익 문구부터 확인하세요",
 description="프랜차이즈 본부가 가맹점 모집 광고를 하기 전에 확인할 것을 정리했습니다. 예상수익 표현, 정보공개서 제공, 14일 숙고 기간, 조건부 지원 표현, 상담 문의 관리를 가맹사업법 기준으로 담았습니다.",
 og_desc="근거 없는 예상수익과 최저수익 보장 표현은 형사처벌까지 갈 수 있습니다.",

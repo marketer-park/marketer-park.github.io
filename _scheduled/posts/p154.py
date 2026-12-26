@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="health-functional-food-ads", num="154", cat="이커머스", date="2027-06-28", read_min=6,
+slug="health-functional-food-ads", num="154", cat="업종별", date="2027-06-28", read_min=6,
 title="건강기능식품 온라인광고, 자율심의부터 확인하세요",
 description="건강기능식품을 온라인으로 광고하기 전에 확인할 것을 정리했습니다. 자율심의, 금지 표현, 전문가 추천 표현, 실증 자료, 광고 문구 점검을 식품표시광고법 기준으로 담았습니다.",
 og_desc="건강기능식품 광고는 원칙적으로 자율심의를 거쳐야 합니다.",

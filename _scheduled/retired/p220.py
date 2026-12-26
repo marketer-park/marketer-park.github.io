@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-unwanted-referrals", num="220", cat="분석", date="2027-10-08", read_min=4,
+slug="ga4-unwanted-referrals", num="220", cat="측정·분석", date="2027-10-08", read_min=4,
 title="GA4 유입에 결제창 주소가 보인다면, 원치 않는 추천 설정",
 description="GA4 원치 않는 추천 목록을 정리했습니다. 왜 결제창이 유입으로 잡히는지, 설정하는 곳, 넣을 도메인, 설정 후 달라지는 것, 주의할 점을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="구매가 광고가 아니라 결제 대행사 사이트에서 온 것처럼 보이면, 광고 성과가 낮게 보입니다.",

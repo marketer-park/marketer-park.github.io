@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="rental-car-ads", num="160", cat="자동차", date="2027-07-07", read_min=6,
+slug="rental-car-ads", num="160", cat="업종별", date="2027-07-07", read_min=6,
 title="렌터카 업체 온라인광고, 시작 전 확인할 5가지",
 description="렌터카 업체가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 등록과 약관, 요금과 보험, 예약 취소 기준, 차량 상태 확인, 성수기 운영을 소비자분쟁해결기준과 찾기쉬운 생활법령정보 기준으로 담았습니다.",
 og_desc="렌터카 손님은 총요금과 자차 보험, 취소 기준을 먼저 봅니다.",

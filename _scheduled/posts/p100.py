@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="photo-studio-ads", num="100", cat="사진", date="2027-09-21", read_min=6,
+slug="photo-studio-ads", num="100", cat="업종별", date="2027-09-21", read_min=6,
 title="사진관·스튜디오 온라인광고, 시작 전 확인할 5가지",
 description="사진관과 촬영 스튜디오가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 촬영 종류별로 다른 손님, 포트폴리오와 초상권, 가격과 추가 비용, 예약 일정, 시기별 수요를 담았습니다.",
 og_desc="사진관 광고는 포트폴리오가 광고 소재이자 판단 기준입니다.",

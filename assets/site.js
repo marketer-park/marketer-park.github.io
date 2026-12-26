@@ -75,6 +75,15 @@ var SITE = {
   var form = document.querySelector('#diagnosis-form');
   if (!form) return;
 
+  // 업종별 안내 페이지에서 넘어오면 업종을 미리 골라 둔다 (?industry=...)
+  try {
+    var pre = new URLSearchParams(location.search).get('industry');
+    var sel = form.querySelector('select[name="industry"]');
+    if (pre && sel) {
+      Array.prototype.forEach.call(sel.options, function (o) { if (o.text === pre) sel.value = o.value || o.text; });
+    }
+  } catch (err) {}
+
   var status = document.querySelector('#form-status');
   var btn = form.querySelector('button[type="submit"]');
   var btnText = btn ? btn.innerHTML : '';

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="kids-product-safety-online", num="208", cat="쇼핑몰", date="2027-09-21", read_min=5,
+slug="kids-product-safety-online", num="208", cat="업종별", date="2027-09-21", read_min=5,
 title="어린이제품 온라인 판매, 안전인증 정보 입력부터",
 description="어린이제품을 온라인으로 팔 때 확인할 것을 정리했습니다. 대상과 인증 종류, 판매 페이지 인증 정보, 오픈마켓·구매대행의 의무, 2026년 개정 내용, 광고 전 점검을 법률신문 보도와 국가기술표준원 안내 기준으로 담았습니다.",
 og_desc="인증 정보가 없으면 오픈마켓이 상품을 내릴 수 있습니다. 광고 전에 먼저 확인하세요.",

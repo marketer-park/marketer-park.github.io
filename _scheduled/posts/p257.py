@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-core-web-vitals", num="257", cat="분석", date="2027-12-02", read_min=4,
+slug="search-console-core-web-vitals", num="257", cat="측정·분석", date="2027-12-02", read_min=4,
 title="실제 방문자가 느끼는 속도, 서치 콘솔 Core Web Vitals 보고서",
 description="구글 서치 콘솔 Core Web Vitals 보고서를 정리했습니다. 세 지표와 기준값, URL 그룹과 상태 판정, 데이터 없음의 뜻, 수정 확인 절차와 한계를 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="실제 방문자 데이터로 홈페이지 속도를 그룹별로 보여 줍니다. 한 지표만 나빠도 그룹 전체가 나쁨이 됩니다.",

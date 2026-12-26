@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="mobile-gift-voucher", num="197", cat="외식", date="2027-09-01", read_min=5,
+slug="mobile-gift-voucher", num="197", cat="업종별", date="2027-09-01", read_min=5,
 title="가게 모바일 상품권·기프티콘 판매, 환불 기준부터",
 description="가게가 모바일 상품권이나 기프티콘을 팔고 광고할 때 확인할 것을 정리했습니다. 유효기간, 기간 지난 뒤 환불, 적립금 환불, 안내 문구, 정산과 사용처를 2025년 9월 공정위 신유형 상품권 표준약관 개정 보도 기준으로 담았습니다.",
 og_desc="유효기간이 지난 모바일 상품권도 환불 기준이 있습니다.",

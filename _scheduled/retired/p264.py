@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-crawl-stats", num="264", cat="분석", date="2027-12-13", read_min=3,
+slug="search-console-crawl-stats", num="264", cat="측정·분석", date="2027-12-13", read_min=3,
 title="구글이 우리 홈페이지를 얼마나 자주 찾는지, 서치 콘솔 크롤링 통계",
 description="구글 서치 콘솔 크롤링 통계 보고서를 정리했습니다. 보여 주는 숫자, 나눠 보는 기준, 호스트 상태 세 가지, 볼 수 있는 속성, 작은 홈페이지가 볼 때 기준을 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="구글이 홈페이지를 얼마나 자주, 어떤 응답으로 수집했는지 보여 줍니다. 페이지가 천 개 안팎보다 적은 사이트는 보통 볼 필요가 없다고 안내합니다.",

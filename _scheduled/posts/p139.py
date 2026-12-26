@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="wedding-hall-ads", num="139", cat="웨딩", date="2027-06-07", read_min=6,
+slug="wedding-hall-ads", num="139", cat="업종별", date="2027-06-07", read_min=6,
 title="웨딩홀·예식장 온라인광고, 시작 전 확인할 5가지",
 description="웨딩홀·예식장이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 비용 안내, 계약 해제 기준, 날짜 수요, 상담 예약, 사진과 후기를 담았습니다.",
 og_desc="웨딩홀 손님은 총비용과 취소 기준을 가장 먼저 봅니다.",

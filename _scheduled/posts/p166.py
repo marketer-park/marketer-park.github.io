@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ecommerce-dark-patterns", num="166", cat="이커머스", date="2027-07-15", read_min=6,
+slug="ecommerce-dark-patterns", num="166", cat="업종별", date="2027-07-15", read_min=6,
 title="쇼핑몰 결제 화면, 다크패턴으로 보이지 않게 점검하세요",
 description="2025년 2월 시행된 전자상거래법 개정의 다크패턴 규제를 쇼핑몰 입장에서 정리했습니다. 정기결제 유료 전환, 순차공개 가격, 사전선택, 잘못된 계층구조, 취소·탈퇴 방해를 담았습니다.",
 og_desc="무료 체험 뒤 몰래 유료 전환, 마지막에 붙는 배송비는 규제 대상입니다.",

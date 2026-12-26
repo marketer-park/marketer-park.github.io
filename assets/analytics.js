@@ -43,7 +43,7 @@ document.addEventListener('click', function (e) {
   var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
   if (!a) return;
   var href = a.getAttribute('href') || '';
-  var name = /diagnosis\.html/.test(href) ? 'diagnosis_cta_click'
+  var name = /diagnosis(-[a-z]+)?\.html/.test(href) ? 'diagnosis_cta_click'
            : /open\.kakao\.com/.test(href) ? 'kakao_click' : '';
   if (!name) return;
   var area = a.closest('header') ? 'header' : a.closest('.hero') ? 'hero'

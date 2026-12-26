@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="oneday-class-ads", num="103", cat="클래스", date="2027-10-01", read_min=6,
+slug="oneday-class-ads", num="103", cat="업종별", date="2027-10-01", read_min=6,
 title="공방·원데이 클래스 온라인광고, 시작 전 확인할 5가지",
 description="공방과 원데이 클래스가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 수업을 고르는 기준, 가격에 포함된 것, 일정과 최소 인원, 취소·환불 안내, 결과물 사진과 후기를 담았습니다.",
 og_desc="클래스 손님은 무엇을 만들고, 얼마에, 언제 가능한지를 봅니다.",

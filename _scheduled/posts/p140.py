@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="marriage-agency-ads", num="140", cat="결혼정보", date="2027-06-08", read_min=6,
+slug="marriage-agency-ads", num="140", cat="업종별", date="2027-06-08", read_min=6,
 title="결혼정보회사 온라인광고, 시작 전 확인할 5가지",
 description="결혼중개업(결혼정보회사)이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 광고 주체와 신고번호 표시, 금지되는 광고 내용, 홈페이지 게시 사항, 회원 사진·정보, 상담 문의 받기를 결혼중개업법 기준으로 담았습니다.",
 og_desc="결혼중개업 광고는 신고번호 표시와 금지 표현부터 확인합니다.",

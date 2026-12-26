@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="phone-store-ads", num="180", cat="통신", date="2027-08-05", read_min=5,
+slug="phone-store-ads", num="180", cat="업종별", date="2027-08-05", read_min=5,
 title="휴대폰 판매점 광고, 단통법 폐지 뒤에도 지킬 것",
 description="휴대폰 판매점과 대리점이 광고할 때 확인할 것을 정리했습니다. 단통법 폐지로 바뀐 것, 여전히 금지되는 차별, 계약서 기재 의무, 광고 문구, 문의 응대를 2025년 7월 정부 발표 보도 기준으로 담았습니다.",
 og_desc="지원금 상한은 없어졌지만, 계약서 기재와 부당한 차별 금지는 남았습니다.",

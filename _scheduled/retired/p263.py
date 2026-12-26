@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-robots-txt-report", num="263", cat="분석", date="2027-12-10", read_min=4,
+slug="search-console-robots-txt-report", num="263", cat="측정·분석", date="2027-12-10", read_min=4,
 title="검색 수집을 막는 파일 점검, 서치 콘솔 robots.txt 보고서",
 description="구글 서치 콘솔 robots.txt 보고서를 정리했습니다. 보고서에 나오는 정보, 가져오기 상태의 뜻, 다시 크롤링 요청, 볼 수 있는 속성과 한계를 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="robots.txt는 크롤링을 막는 파일입니다. 검색 결과에서 빼려면 noindex를 써야 합니다. 보고서로 구글이 파일을 어떻게 읽었는지 확인합니다.",

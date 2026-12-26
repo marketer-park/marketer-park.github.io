@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="new-online-store-first-month", num="108", cat="이커머스", date="2027-10-19", read_min=7,
+slug="new-online-store-first-month", num="108", cat="업종별", date="2027-10-19", read_min=7,
 title="새로 연 온라인 쇼핑몰, 첫 달 광고는 이렇게",
 description="스마트스토어나 자사몰을 새로 연 판매자가 첫 달 광고를 어떻게 할지 정리했습니다. 광고 전에 갖출 것, 첫 달 목표를 판매보다 배우기로 잡는 이유, 작게 시험하는 순서, 볼 숫자, 하지 말아야 할 것을 담았습니다.",
 og_desc="첫 달 광고는 많이 파는 것보다 무엇이 팔리는지 배우는 달입니다.",

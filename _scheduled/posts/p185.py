@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="laundry-shop-ads", num="185", cat="생활서비스", date="2027-08-12", read_min=5,
+slug="laundry-shop-ads", num="185", cat="업종별", date="2027-08-12", read_min=5,
 title="세탁소·세탁 배달 온라인광고, 시작 전 확인할 5가지",
 description="세탁소와 세탁 배달 서비스가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 요금과 처리 기간, 인수할 때 상태 확인, 분실·훼손 배상 기준, 회수 기간, 문의 응대를 세탁업 표준약관 기준으로 담았습니다.",
 og_desc="세탁 손님은 맡긴 옷이 상하면 어떻게 되는지를 먼저 묻습니다.",

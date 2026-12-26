@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-google-signals", num="253", cat="분석", date="2027-11-26", read_min=4,
+slug="ga4-google-signals", num="253", cat="측정·분석", date="2027-11-26", read_min=4,
 title="휴대폰으로 보고 PC로 문의한 손님, GA4 구글 신호",
 description="GA4 구글 신호 데이터 수집을 정리했습니다. 무엇을 하는지, 얻는 것, 개인정보 범위, 켜는 법과 지역 설정, 알아 둘 점을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="구글 계정에 로그인하고 광고 맞춤설정을 켠 사용자의 기기 간 이동과 인구통계를 보고서에 더해 줍니다.",

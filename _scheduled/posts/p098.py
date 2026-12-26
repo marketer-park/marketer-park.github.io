@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="restaurant-cafe-ads", num="098", cat="외식", date="2027-09-10", read_min=7,
+slug="restaurant-cafe-ads", num="098", cat="업종별", date="2027-09-10", read_min=7,
 title="음식점·카페 온라인광고, 시작 전 확인할 5가지",
 description="음식점과 카페가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 손님이 찾는 때와 방식, 지도 정보와 메뉴 사진, 원산지 표시, 배달앱과 매장 광고 나누기, 리뷰 관리를 담았습니다.",
 og_desc="음식점 광고는 지도와 사진, 그리고 원산지 표시부터.",

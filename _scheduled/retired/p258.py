@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-removals", num="258", cat="분석", date="2027-12-03", read_min=4,
+slug="search-console-removals", num="258", cat="측정·분석", date="2027-12-03", read_min=4,
 title="검색에서 지우고 싶은 페이지가 있을 때, 서치 콘솔 삭제 도구",
 description="구글 서치 콘솔 삭제 도구를 정리했습니다. 임시 삭제와 스니펫 지우기, 영구 삭제 방법, 사용할 수 있는 사람과 절차, 도구로 해결되지 않는 일을 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="임시 삭제는 약 6개월 동안 검색에서 숨길 뿐입니다. 영구히 빼려면 페이지 삭제·비밀번호·noindex가 필요합니다.",

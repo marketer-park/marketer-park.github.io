@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="one-plus-one-ad", num="230", cat="쇼핑몰", date="2027-10-25", read_min=4,
+slug="one-plus-one-ad", num="230", cat="업종별", date="2027-10-25", read_min=4,
 title="‘1+1’ 광고, 낱개 가격보다 실제로 싸야 합니다",
 description="‘1+1’ 행사 광고를 할 때 확인할 것을 정리했습니다. 대법원 판단 기준, 거짓·과장 광고가 되는 경우, 광고 전 점검, 묶음 행사 문구를 대법원 판결 안내 기준으로 담았습니다.",
 og_desc="1+1 가격이 평소 1개 가격의 두 배와 같거나 더 비싸면 거짓·과장 광고가 될 수 있습니다.",

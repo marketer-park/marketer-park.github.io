@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="farm-direct-sales-ads", num="181", cat="이커머스", date="2027-08-06", read_min=5,
+slug="farm-direct-sales-ads", num="181", cat="업종별", date="2027-08-06", read_min=5,
 title="농산물 직거래·온라인 판매 광고, 원산지 표시부터",
 description="농가와 산지 판매자가 온라인으로 농산물을 팔 때 확인할 것을 정리했습니다. 원산지 표시 의무, 표시 방법, 허위 표시 처벌, 상세페이지 구성, 배달앱 판매를 농수산물 원산지표시법 기준으로 담았습니다.",
 og_desc="온라인으로 파는 농산물도 원산지 표시 의무가 있습니다.",

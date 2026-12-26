@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-performance-report", num="236", cat="분석", date="2027-11-03", read_min=4,
+slug="search-console-performance-report", num="236", cat="측정·분석", date="2027-11-03", read_min=4,
 title="구글 검색에서 우리 홈페이지가 어떻게 보이는지, 서치 콘솔 실적 보고서",
 description="구글 서치 콘솔 실적 보고서를 정리했습니다. 네 가지 지표, 나눠 볼 수 있는 기준, 기간과 비교, 숫자를 읽을 때 주의할 점, 광고와 함께 쓰는 법을 구글 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="클릭·노출·클릭률·평균 순위를 검색어와 페이지별로 볼 수 있습니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-ecommerce-purchases", num="237", cat="분석", date="2027-11-04", read_min=4,
+slug="ga4-ecommerce-purchases", num="237", cat="측정·분석", date="2027-11-04", read_min=4,
 title="쇼핑몰 상품별로 보고 담고 산 수, GA4 전자상거래 구매 보고서",
 description="GA4 전자상거래 구매 보고서를 정리했습니다. 어디서 보는지, 네 가지 지표, 상품 기준, 숫자가 안 나올 때 확인할 것, 광고에 쓰는 법을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="상품별로 본 수·장바구니에 담은 수·구매 수를 나란히 보면 문제 상품이 보입니다.",

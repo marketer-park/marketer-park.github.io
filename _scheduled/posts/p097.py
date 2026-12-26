@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="beauty-salon-ads", num="097", cat="뷰티", date="2027-09-07", read_min=7,
+slug="beauty-salon-ads", num="097", cat="업종별", date="2027-09-07", read_min=7,
 title="미용실·네일·피부관리샵 온라인광고, 시작 전 확인할 5가지",
 description="미용실, 네일샵, 피부관리샵 같은 뷰티 매장이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 손님이 찾는 방식, 사진이 결정하는 이유, 가격 표시, 의료 표현 주의, 예약과 재방문 연결을 담았습니다.",
 og_desc="뷰티 매장 광고는 사진과 예약 연결이 대부분을 정합니다.",

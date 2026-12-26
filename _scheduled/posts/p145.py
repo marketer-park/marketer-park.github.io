@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="postpartum-care-center-ads", num="145", cat="육아", date="2027-06-15", read_min=6,
+slug="postpartum-care-center-ads", num="145", cat="업종별", date="2027-06-15", read_min=6,
 title="산후조리원 온라인광고, 시작 전 확인할 5가지",
 description="산후조리원이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 신고·책임보험, 요금과 부가 서비스, 감염·안전 관리, 계약 해제 기준, 예약 상담을 모자보건법과 소비자분쟁해결기준 기준으로 담았습니다.",
 og_desc="산후조리원 손님은 요금 구성과 감염 관리를 가장 먼저 봅니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="performance-ticket-ads", num="192", cat="공연", date="2027-08-24", read_min=5,
+slug="performance-ticket-ads", num="192", cat="업종별", date="2027-08-24", read_min=5,
 title="공연·전시·체험 티켓 광고, 환불 기준부터 보여 주세요",
 description="소규모 공연, 전시, 체험 행사가 티켓을 광고할 때 확인할 것을 정리했습니다. 환불 기준, 주최 측 사정 취소, 시간·장소 정보, 좌석과 연령 안내, 광고 시기를 소비자분쟁해결기준과 정부 안내 기준으로 담았습니다.",
 og_desc="티켓 구매자는 취소하면 얼마를 돌려받는지 먼저 봅니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="insurance-agent-ads", num="119", cat="금융", date="2027-11-26", read_min=7,
+slug="insurance-agent-ads", num="119", cat="업종별", date="2027-11-26", read_min=7,
 title="보험설계사 블로그·SNS 광고, 시작 전 확인할 5가지",
 description="보험설계사·보험대리점이 블로그나 SNS로 광고하기 전에 확인할 5가지를 정리했습니다. 상품 광고와 업무 광고의 차이, 직접판매업자 확인과 표시, 필수 기재 사항, 협찬 표시, 상담 문의 받기를 금융당국 가이드라인 기준으로 담았습니다.",
 og_desc="보험 광고는 상품 광고인지 업무 광고인지부터 나눕니다.",

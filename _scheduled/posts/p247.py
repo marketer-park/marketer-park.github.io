@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-attribution-settings", num="247", cat="분석", date="2027-11-18", read_min=5,
+slug="ga4-attribution-settings", num="247", cat="측정·분석", date="2027-11-18", read_min=5,
 title="GA4와 구글 광고 전환 숫자가 다를 때, GA4 기여 설정 확인",
 description="GA4 기여 설정을 정리했습니다. 설정하는 곳, 보고 기여 모델, 주요 이벤트 전환 확인 기간, 구글 광고로 보내는 채널 범위, 바꿀 때 주의할 점을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="기여 모델 변경은 지난 데이터에도, 전환 확인 기간 변경은 앞으로만 적용됩니다.",

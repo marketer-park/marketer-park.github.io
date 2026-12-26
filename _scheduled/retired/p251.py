@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-links-report", num="251", cat="분석", date="2027-11-24", read_min=4,
+slug="search-console-links-report", num="251", cat="측정·분석", date="2027-11-24", read_min=4,
 title="어떤 사이트가 우리 홈페이지를 소개하는지, 서치 콘솔 링크 보고서",
 description="구글 서치 콘솔 링크 보고서를 정리했습니다. 외부 링크와 내부 링크, 데이터의 한계, 활용법, 내보내기를 구글 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="블로그나 업체 소개 사이트가 우리 어떤 페이지를 링크하는지, 내부 링크가 부족한 페이지는 어디인지 볼 수 있습니다.",

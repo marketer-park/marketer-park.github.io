@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-annotations", num="224", cat="분석", date="2027-10-15", read_min=4,
+slug="ga4-annotations", num="224", cat="측정·분석", date="2027-10-15", read_min=4,
 title="GA4 그래프에 메모 남기기, 주석으로 변화 이유 기록",
 description="GA4 주석 기능을 정리했습니다. 무엇인지, 누가 만들 수 있는지, 만드는 법, 남겨 둘 만한 일, 시스템 주석을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="광고를 바꾼 날, 홈페이지를 고친 날을 그래프에 적어 두면 몇 달 뒤에도 이유를 찾을 수 있습니다.",

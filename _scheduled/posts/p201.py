@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="kakao-channel-message-check", num="201", cat="카카오", date="2027-09-07", read_min=5,
+slug="kakao-channel-message-check", num="201", cat="카카오·당근", date="2027-09-07", read_min=5,
 title="카카오톡 채널 메시지 보내기 전, 이것만 점검하세요",
 description="카카오톡 채널 메시지를 보내기 전에 점검할 것을 정리했습니다. 발송 대상 고르기, 광고성 메시지 선택, 고객센터 연락처, 연령 제한 업종, 웰컴메시지를 카카오비즈니스 가이드 기준으로 담았습니다.",
 og_desc="광고성 내용이 있으면 광고성으로 선택하고 KISA 가이드를 지켜야 합니다.",

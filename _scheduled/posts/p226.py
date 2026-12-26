@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-comparisons", num="226", cat="분석", date="2027-10-19", read_min=4,
+slug="ga4-comparisons", num="226", cat="측정·분석", date="2027-10-19", read_min=4,
 title="모바일과 PC를 나란히, GA4 비교 기능",
 description="GA4 비교 기능을 정리했습니다. 무엇인지, 만드는 법, 조건 쓰는 규칙, 저장한 비교, 광고주가 자주 쓸 비교를 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="보고서 하나에서 모바일과 PC, 지역별 숫자를 색으로 나눠 볼 수 있습니다.",

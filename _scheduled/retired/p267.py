@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-bigquery-export", num="267", cat="분석", date="2027-12-16", read_min=4,
+slug="ga4-bigquery-export", num="267", cat="측정·분석", date="2027-12-16", read_min=4,
 title="GA4 원본 데이터를 따로 쌓고 싶다면, BigQuery 내보내기",
 description="GA4 BigQuery 내보내기를 정리했습니다. 내보내지는 데이터, 일별·스트리밍 방식 차이, 일일 한도와 비용, 데이터가 들어오는 시점, 시작 전 확인할 점을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="GA4의 이벤트 원본 데이터를 BigQuery로 보냅니다. 일반 속성은 하루 100만 이벤트까지이고, 샌드박스 한도를 넘거나 스트리밍을 쓰면 비용이 생깁니다.",

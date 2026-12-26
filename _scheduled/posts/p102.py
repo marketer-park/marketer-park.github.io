@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="pet-business-ads", num="102", cat="반려동물", date="2027-09-28", read_min=6,
+slug="pet-business-ads", num="102", cat="업종별", date="2027-09-28", read_min=6,
 title="반려동물 미용·호텔·용품점 온라인광고, 시작 전 확인할 5가지",
 description="반려동물 미용, 호텔·위탁, 용품점이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 영업 등록 확인, 보호자가 걱정하는 것, 사진과 동의, 가격 기준, 동물병원과 다른 점을 담았습니다.",
 og_desc="보호자는 가격보다 안전과 환경을 먼저 봅니다.",

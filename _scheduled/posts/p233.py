@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-realtime-report", num="233", cat="분석", date="2027-10-28", read_min=4,
+slug="ga4-realtime-report", num="233", cat="측정·분석", date="2027-10-28", read_min=4,
 title="광고를 켠 직후 손님이 들어오는지, GA4 실시간 보고서",
 description="GA4 실시간 보고서를 정리했습니다. 무엇을 보여 주는지, 카드 읽는 법, 쓰면 좋은 때, 디버그 뷰와의 차이, 한계를 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="새 캠페인을 켜거나 이벤트 글을 올린 직후, 지난 30분 방문을 바로 확인할 수 있습니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-engagement-rate", num="240", cat="분석", date="2027-11-09", read_min=4,
+slug="ga4-engagement-rate", num="240", cat="측정·분석", date="2027-11-09", read_min=4,
 title="GA4 참여율과 이탈률, 숫자가 뜻하는 것",
 description="GA4 참여 세션, 참여율, 이탈률의 정의를 정리했습니다. 참여 세션의 세 조건, 참여율과 이탈률의 관계, 광고 방문을 볼 때의 해석, 주의할 점을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="10초 넘게 머물거나, 주요 이벤트가 있거나, 2페이지 이상 보면 참여 세션입니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="car-repair-ads", num="101", cat="자동차", date="2027-09-24", read_min=6,
+slug="car-repair-ads", num="101", cat="업종별", date="2027-09-24", read_min=6,
 title="자동차 정비·세차·광택 온라인광고, 시작 전 확인할 5가지",
 description="자동차 정비소, 세차장, 광택·코팅 업체가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 급한 손님과 미리 찾는 손님, 견적 안내, 등록·자격 보여 주기, 작업 사진, 예약과 위치 안내를 담았습니다.",
 og_desc="급한 손님은 지도와 전화, 미리 찾는 손님은 견적과 사진.",

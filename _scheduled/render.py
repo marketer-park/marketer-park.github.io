@@ -14,6 +14,28 @@ FAQ_ITEM = '''<div style="border-bottom:1px solid var(--rule-soft);padding:22px 
 <p style="margin:0;font-size:14.5px;color:var(--ink-soft);line-height:1.75;">{a}</p>
 </div>'''
 
+
+CAT_CTA = {
+    '대행사': ('지금 맡긴 계정, 무료로 점검받기', '../diagnosis.html'),
+    '광고비': ('광고비 새는 곳 무료 진단', '../diagnosis.html'),
+    '네이버': ('네이버 광고 계정 무료 진단', '../diagnosis.html'),
+}
+INDUSTRY_CTA = [
+    (('동물병원',), ('동네 매장·생활서비스 광고 무료 진단', '../diagnosis-local.html')),
+    (('병원', '의원', '피부과', '성형', '치과', '한의원'), ('병원·의원 광고 무료 진단', '../diagnosis-clinic.html')),
+    (('학원', '교육', '강의', '공부방', '교습'), ('학원·교육 광고 무료 진단', '../diagnosis-academy.html')),
+    (('세무', '회계', '노무', '법무', '변호사', '공인중개', '보험'), ('법률·세무·전문직 광고 무료 진단', '../diagnosis-professional.html')),
+    (('쇼핑몰', '이커머스', '스토어', '온라인 판매', '온라인으로 팔', '판매자', '화장품', '건강기능식품', '의료기기', '구매대행', '어린이제품', '1+1', '할인', '친환경', '결제'), ('쇼핑몰·이커머스 광고 무료 진단', '../diagnosis-shop.html')),
+]
+
+def cta_for(p):
+    if p['cat'] == '업종별':
+        for words, cta in INDUSTRY_CTA:
+            if any(w in p['title'] for w in words):
+                return cta
+        return ('동네 매장·생활서비스 광고 무료 진단', '../diagnosis-local.html')
+    return CAT_CTA.get(p['cat'], ('무료 광고 진단 신청', '../diagnosis.html'))
+
 def render(p, template=None):
     url = f"https://marketer-park.github.io/posts/{p['slug']}.html"
     d = date.fromisoformat(p['date'])
@@ -53,6 +75,7 @@ def render(p, template=None):
         '%%KICKER%%': f"{p['num']} · {p['cat']}", '%%SUB%%': esc(p['sub']), '%%BYLINE%%': byline,
         '%%CALLOUT%%': esc(p['callout']), '%%INTRO%%': p['intro'].strip(), '%%TOC%%': toc,
         '%%BODY%%': '\n'.join(body), '%%FOOTNOTE%%': esc(p['foot_note']), '%%RELATED%%': related,
+        '%%CTA_LABEL%%': esc(cta_for(p)[0]), '%%CTA_HREF%%': cta_for(p)[1],
     }
     for k, v in rep.items():
         out = out.replace(k, v)

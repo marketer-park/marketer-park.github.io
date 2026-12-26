@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="franchise-store-local-ads", num="118", cat="가맹점", date="2027-11-23", read_min=6,
+slug="franchise-store-local-ads", num="118", cat="업종별", date="2027-11-23", read_min=6,
 title="프랜차이즈 가맹점 지역 광고, 시작 전 확인할 5가지",
 description="프랜차이즈 가맹점이 직접 지역 광고를 하기 전에 확인할 5가지를 정리했습니다. 가맹계약과 브랜드 기준, 본사 광고와 겹치는지, 광고비 분담 동의, 영업 지역, 가게 고유 정보 보여 주기를 담았습니다.",
 og_desc="가맹점 광고는 계약과 브랜드 기준부터 확인합니다.",

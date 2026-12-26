@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-custom-dimensions", num="227", cat="분석", date="2027-10-20", read_min=5,
+slug="ga4-custom-dimensions", num="227", cat="측정·분석", date="2027-10-20", read_min=5,
 title="GA4에 보낸 값이 보고서에 안 보인다면, 맞춤 측정기준 등록",
 description="GA4 맞춤 측정기준과 측정항목을 정리했습니다. 왜 필요한지, 범위 종류, 문의 업종 예시, 한도, 지켜야 할 것을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="문의 양식 이름, 상담 종류 같은 값을 보내도 등록하지 않으면 보고서에서 쓸 수 없습니다.",

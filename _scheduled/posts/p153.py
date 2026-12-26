@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="local-business-structured-data", num="153", cat="홈페이지", date="2027-06-25", read_min=5,
+slug="local-business-structured-data", num="153", cat="측정·분석", date="2027-06-25", read_min=5,
 title="동네 가게 홈페이지, 구조화 데이터로 영업 정보를 알려 주세요",
 description="동네 가게 홈페이지에 LocalBusiness 구조화 데이터를 넣는 방법을 정리했습니다. 무엇이 좋아지는지, 필수·권장 속성, 넣는 위치, 테스트 방법, 기대치를 구글 검색 센터 기준으로 담았습니다.",
 og_desc="가게 이름·주소·영업시간을 검색엔진이 읽기 쉽게 알려 주세요.",

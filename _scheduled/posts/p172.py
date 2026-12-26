@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="liquor-bar-ads", num="172", cat="외식", date="2027-07-26", read_min=6,
+slug="liquor-bar-ads", num="172", cat="업종별", date="2027-07-26", read_min=6,
 title="술집·양조장·주류 판매 광고, 국민건강증진법 기준부터",
 description="술집, 양조장, 주류 판매점이 광고할 때 확인할 것을 정리했습니다. 금지 표현, 광고 금지 매체와 시간, 경고 문구, 경품, SNS 광고를 국민건강증진법과 시행령 기준으로 담았습니다.",
 og_desc="주류 광고는 음주 장면, 경품, 효능 표현이 법으로 제한됩니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="sangjo-service-ads", num="149", cat="상조", date="2027-06-21", read_min=6,
+slug="sangjo-service-ads", num="149", cat="업종별", date="2027-06-21", read_min=6,
 title="상조 서비스 온라인광고, 시작 전 확인할 5가지",
 description="상조 서비스(선불식 할부거래업)가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 등록과 선수금 보전, 확인 방법 안내, 해약환급금, 청약철회, 광고 문구를 할부거래법 기준으로 담았습니다.",
 og_desc="상조 손님은 납입금이 안전한지부터 확인합니다.",

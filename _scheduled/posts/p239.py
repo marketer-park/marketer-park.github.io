@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-not-set", num="239", cat="분석", date="2027-11-08", read_min=4,
+slug="ga4-not-set", num="239", cat="측정·분석", date="2027-11-08", read_min=4,
 title="GA4 보고서에 ‘(not set)’이 많다면, 원인부터 확인",
 description="GA4 보고서의 (not set) 값을 정리했습니다. 무슨 뜻인지, 측정기준별 원인, 구글 광고 관련 원인, 동의 배너 관련 원인, 줄이는 순서를 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="(not set)은 GA4가 그 값을 받지 못했다는 표시입니다. 광고 연결이나 태그 설정으로 줄일 수 있는 경우가 많습니다.",

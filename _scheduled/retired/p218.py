@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-debugview", num="218", cat="분석", date="2027-10-06", read_min=4,
+slug="ga4-debugview", num="218", cat="측정·분석", date="2027-10-06", read_min=4,
 title="GA4 이벤트가 잘 들어오는지, 디버그 뷰로 바로 확인하기",
 description="GA4 디버그 뷰를 정리했습니다. 무엇인지, 디버그 모드 켜는 법, 화면 보는 법, 문의 이벤트 점검 순서, 주의할 점을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="문의 이벤트를 설정했다면, 보고서가 쌓이기 전에 디버그 뷰로 바로 확인할 수 있습니다.",

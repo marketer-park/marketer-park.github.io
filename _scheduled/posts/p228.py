@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-landing-page-report", num="228", cat="분석", date="2027-10-21", read_min=4,
+slug="ga4-landing-page-report", num="228", cat="측정·분석", date="2027-10-21", read_min=4,
 title="광고로 들어온 첫 페이지가 일을 하는지, GA4 방문 페이지 보고서",
 description="GA4 방문 페이지 보고서를 정리했습니다. 어디서 보는지, 무엇을 보여 주는지, 유입 경로와 함께 보는 법, 문의 업종이 볼 것을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="광고 방문 페이지별로 문의(주요 이벤트)가 얼마나 나오는지 보면 고칠 페이지가 보입니다.",

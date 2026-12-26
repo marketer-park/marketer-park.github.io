@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="used-car-dealer-ads", num="152", cat="자동차", date="2027-06-24", read_min=6,
+slug="used-car-dealer-ads", num="152", cat="업종별", date="2027-06-24", read_min=6,
 title="중고차 매매 온라인광고, 시작 전 확인할 5가지",
 description="중고차 매매업자가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 성능·상태점검기록부, 실제 매물과 가격, 총비용 표시, 할부 안내, 문의 응대를 자동차관리법과 국토교통부 입법예고 기준으로 담았습니다.",
 og_desc="중고차 손님은 실제 매물인지, 총비용이 얼마인지를 먼저 봅니다.",

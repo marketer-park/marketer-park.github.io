@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-manual-actions", num="245", cat="분석", date="2027-11-16", read_min=5,
+slug="search-console-manual-actions", num="245", cat="측정·분석", date="2027-11-16", read_min=5,
 title="구글 검색 유입이 갑자기 끊겼다면, 서치 콘솔 수동 조치 확인",
 description="구글 서치 콘솔 수동 조치 보고서를 정리했습니다. 수동 조치가 무엇인지, 영향, 흔한 유형, 고치고 검토 요청하는 순서, 보안 문제와의 차이를 구글 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="사람 검토자가 스팸 정책 위반을 확인하면 페이지 순위가 떨어지거나 검색에서 빠질 수 있습니다.",

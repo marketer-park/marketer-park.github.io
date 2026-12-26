@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="google-tag-manager-basics", num="217", cat="분석", date="2027-10-05", read_min=5,
+slug="google-tag-manager-basics", num="217", cat="측정·분석", date="2027-10-05", read_min=5,
 title="구글 태그 관리자, 태그·트리거·변수만 알면 됩니다",
 description="구글 태그 관리자의 기본 개념을 정리했습니다. 왜 쓰는지, 태그·트리거·변수, 데이터 레이어, 문의 완료 예시, 관리 습관을 구글 태그 관리자 고객센터 기준으로 담았습니다.",
 og_desc="홈페이지 코드를 매번 고치지 않고 광고 태그를 한곳에서 관리할 수 있습니다.",

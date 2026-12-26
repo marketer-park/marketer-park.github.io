@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-security-issues", num="250", cat="분석", date="2027-11-23", read_min=4,
+slug="search-console-security-issues", num="250", cat="측정·분석", date="2027-11-23", read_min=4,
 title="홈페이지에 ‘위험한 사이트’ 경고가 뜬다면, 서치 콘솔 보안 문제",
 description="구글 서치 콘솔 보안 문제 보고서를 정리했습니다. 무엇을 보여 주는지, 문제 유형, 광고에 미치는 영향, 고치고 검토 요청하는 순서, 수동 조치와의 차이를 구글 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="해킹이나 악성 코드가 발견되면 검색 결과와 브라우저에 경고가 뜰 수 있습니다.",

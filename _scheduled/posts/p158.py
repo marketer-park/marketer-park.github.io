@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="food-online-sales-claims", num="158", cat="이커머스", date="2027-07-05", read_min=5,
+slug="food-online-sales-claims", num="158", cat="업종별", date="2027-07-05", read_min=5,
 title="수제청·반찬·떡을 온라인으로 팔 때, 효능 표현은 이렇게",
 description="수제청, 반찬, 떡, 수제 간식처럼 일반 식품을 온라인으로 팔 때 피해야 할 표현을 정리했습니다. 질병 효능, 의약품·건강기능식품 오인, 과장, 바꿔 쓸 표현, 후기 관리를 식품표시광고법 기준으로 담았습니다.",
 og_desc="일반 식품에 ‘면역력’, ‘혈당’ 같은 효능 표현은 조심해야 합니다.",

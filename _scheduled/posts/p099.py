@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="fitness-studio-ads", num="099", cat="운동", date="2027-09-17", read_min=7,
+slug="fitness-studio-ads", num="099", cat="업종별", date="2027-09-17", read_min=7,
 title="헬스장·필라테스·PT 온라인광고, 시작 전 확인할 5가지",
 description="헬스장, 필라테스, PT 스튜디오가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 체험 신청과 등록을 나눠 보기, 가격과 환불 조건, 몸 변화 표현 주의, 강사 소개, 계절 흐름을 담았습니다.",
 og_desc="운동 시설 광고는 체험에서 등록까지의 흐름을 봅니다.",

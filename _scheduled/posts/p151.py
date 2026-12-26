@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="privacy-policy-page", num="151", cat="홈페이지", date="2027-06-23", read_min=6,
+slug="privacy-policy-page", num="151", cat="측정·분석", date="2027-06-23", read_min=6,
 title="문의 받는 홈페이지라면, 개인정보 처리방침부터 갖춰 두세요",
 description="문의 양식이 있는 홈페이지가 개인정보 처리방침에 담을 내용을 정리했습니다. 처리 목적과 항목, 보유 기간, 위탁과 제3자 제공, 정보주체 권리, 보호책임자와 변경 공개를 개인정보 보호법과 개인정보보호위원회 안내 기준으로 담았습니다.",
 og_desc="문의 양식이 있는 홈페이지에는 처리방침이 함께 있어야 합니다.",

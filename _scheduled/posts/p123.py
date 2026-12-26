@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="animal-hospital-ads", num="123", cat="반려동물", date="2027-12-10", read_min=6,
+slug="animal-hospital-ads", num="123", cat="업종별", date="2027-12-10", read_min=6,
 title="동물병원 온라인광고, 시작 전 확인할 5가지",
 description="동물병원이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 수의사법상 허위·과대광고, ‘전문의’ 표현, 진료비 안내, 보호자가 찾는 정보, 사진과 후기를 담았습니다.",
 og_desc="동물병원 광고는 ‘전문의’ 표현과 과대광고부터 확인합니다.",

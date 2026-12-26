@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-cross-domain", num="204", cat="분석", date="2027-09-10", read_min=5,
+slug="ga4-cross-domain", num="204", cat="측정·분석", date="2027-09-10", read_min=5,
 title="예약·결제 페이지가 다른 주소라면, GA4 교차 도메인 설정",
 description="홈페이지와 예약·결제 페이지의 주소가 다를 때 GA4 교차 도메인 측정을 정리했습니다. 필요한 경우, 원리, 설정 순서, 확인 방법, 흔한 문제를 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="주소가 바뀌는 순간 방문자가 새 사람으로 잡히면 광고 성과가 끊겨 보입니다.",

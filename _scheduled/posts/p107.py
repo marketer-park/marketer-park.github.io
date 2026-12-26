@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="florist-gift-ads", num="107", cat="꽃집", date="2027-10-15", read_min=6,
+slug="florist-gift-ads", num="107", cat="업종별", date="2027-10-15", read_min=6,
 title="꽃집·선물 가게 온라인광고, 시작 전 확인할 5가지",
 description="꽃집과 선물 가게가 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 기념일 달력, 주문 목적별로 나누기, 사진과 실물, 배달 지역과 마감 시간, 주문 확인과 결제 안내를 담았습니다.",
 og_desc="꽃집 광고는 기념일 달력과 마감 시간이 성패를 가릅니다.",

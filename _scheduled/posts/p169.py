@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="discount-price-display", num="169", cat="이커머스", date="2027-07-21", read_min=6,
+slug="discount-price-display", num="169", cat="업종별", date="2027-07-21", read_min=6,
 title="할인율 크게 쓰기 전에, 정가와 조건부 할인 표시부터",
 description="할인 광고에서 정가와 할인율을 표시할 때 확인할 것을 정리했습니다. 부풀린 정가, 가짜 시간 한정 할인, 조건부 할인 표시, 쿠폰 조건, 할인율 계산 기준을 2026년 5월 공정거래위원회·한국소비자원 점검 결과 기준으로 담았습니다.",
 og_desc="정가를 올려 할인율을 부풀리면 공정위 점검 대상이 됩니다.",

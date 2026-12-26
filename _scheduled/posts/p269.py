@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="search-console-insights-report", num="269", cat="분석", date="2027-12-20", read_min=3,
+slug="search-console-insights-report", num="269", cat="측정·분석", date="2027-12-20", read_min=3,
 title="구글 검색 성과를 한 화면에, 서치 콘솔 인사이트 보고서",
 description="구글 서치 콘솔 인사이트 보고서를 정리했습니다. 보여 주는 항목, 상승·하락의 기준, 브랜드·비브랜드 구분, 실적 보고서와의 차이, 알아 둘 한계를 서치 콘솔 고객센터 기준으로 담았습니다.",
 og_desc="클릭·노출, 인기 페이지, 오르내리는 검색어를 한 화면에 요약합니다. 항목을 누르면 같은 기간으로 걸러진 실적 보고서로 이동합니다.",

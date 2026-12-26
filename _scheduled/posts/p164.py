@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="long-term-care-center-ads", num="164", cat="돌봄", date="2027-07-13", read_min=6,
+slug="long-term-care-center-ads", num="164", cat="업종별", date="2027-07-13", read_min=6,
 title="방문요양·주간보호·요양원 홍보, 본인부담금 면제 문구는 안 됩니다",
 description="장기요양기관(방문요양, 주간보호, 요양원)이 온라인 홍보 전에 확인할 것을 정리했습니다. 본인부담금 면제·감경 금지, 소개·알선·유인 금지, 본인부담률 안내, 서비스 정보, 상담 문의를 노인장기요양보험법 기준으로 담았습니다.",
 og_desc="장기요양기관 홍보에서 본인부담금 면제·할인 문구는 금지됩니다.",

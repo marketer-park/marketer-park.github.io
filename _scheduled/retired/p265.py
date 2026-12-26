@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-user-id", num="265", cat="분석", date="2027-12-14", read_min=4,
+slug="ga4-user-id", num="265", cat="측정·분석", date="2027-12-14", read_min=4,
 title="회원 로그인이 있는 홈페이지라면, GA4 사용자 ID",
 description="GA4 사용자 ID(User-ID)를 정리했습니다. 무엇을 하는지, ID를 만들 때 지킬 것, 로그아웃 처리, 보고 ID 설정, 알아 둘 한계를 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="회원 번호처럼 직접 만든 ID를 GA4에 보내면 기기가 바뀌어도 같은 사람으로 셉니다. 개인 식별 정보는 넣으면 안 됩니다.",

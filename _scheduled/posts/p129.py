@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="page-title-description", num="129", cat="홈페이지", date="2027-05-24", read_min=6,
+slug="page-title-description", num="129", cat="측정·분석", date="2027-05-24", read_min=6,
 title="홈페이지 페이지 제목과 설명, 검색 결과에 맞게 쓰는 법",
 description="홈페이지 각 페이지의 제목(title)과 설명(meta description)을 검색 결과에 맞게 쓰는 법을 정리했습니다. 페이지마다 다르게, 제목 쓰는 순서, 설명 쓰는 법, 구글이 바꿔 보여 줄 때, 점검 순서를 구글 검색 센터 문서 기준으로 담았습니다.",
 og_desc="검색 결과에 보이는 첫 줄은 페이지 제목에서 시작합니다.",

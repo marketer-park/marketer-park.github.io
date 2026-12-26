@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-custom-insights", num="270", cat="분석", date="2027-12-21", read_min=3,
+slug="ga4-custom-insights", num="270", cat="측정·분석", date="2027-12-21", read_min=3,
 title="문의가 갑자기 줄면 메일로 알려 주게, GA4 맞춤 통계",
 description="GA4 맞춤 통계(맞춤 인사이트)를 정리했습니다. 자동 통계와의 차이, 만드는 법과 평가 주기, 조건 설정, 이메일 알림, 관리와 권한을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="원하는 조건을 정해 두면 조건이 충족될 때 GA4 대시보드에 표시하고 이메일로도 알려 줍니다. 속성당 50개까지 만들 수 있습니다.",

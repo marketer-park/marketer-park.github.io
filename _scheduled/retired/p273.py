@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-audience-triggers", num="273", cat="분석", date="2027-12-24", read_min=3,
+slug="ga4-audience-triggers", num="273", cat="측정·분석", date="2027-12-24", read_min=3,
 title="조건을 채운 순간을 이벤트로, GA4 잠재고객 트리거",
 description="GA4 잠재고객 트리거를 정리했습니다. 무엇을 하는지, 만드는 법, 이벤트 생성과의 차이, 개수 한도와 제약, 활용 예시를 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="사용자가 잠재고객 조건을 채우는 순간 이벤트를 기록합니다. 주요 이벤트로 지정해 광고 전환처럼 쓸 수도 있습니다.",

@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-predictive-audiences", num="266", cat="분석", date="2027-12-15", read_min=4,
+slug="ga4-predictive-audiences", num="266", cat="측정·분석", date="2027-12-15", read_min=4,
 title="곧 살 것 같은 사람, 떠날 것 같은 사람, GA4 예측 잠재고객",
 description="GA4 예측 잠재고객을 정리했습니다. 예측 측정항목 세 가지, 추천 잠재고객, 만드는 법과 범위 설정, 광고 계정 연결과 활용, 쓰기 전에 확인할 조건을 구글 애널리틱스 고객센터 기준으로 담았습니다.",
 og_desc="구매 가능성, 이탈 가능성, 예상 수익으로 잠재고객을 만들 수 있습니다. 속성이 예측 측정항목 조건을 갖춰야 합니다.",

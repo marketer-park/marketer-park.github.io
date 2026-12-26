@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="kc-safety-info-online", num="194", cat="이커머스", date="2027-08-26", read_min=5,
+slug="kc-safety-info-online", num="194", cat="업종별", date="2027-08-26", read_min=5,
 title="해외 구매대행·병행수입 판매, KC 정보 게시부터",
 description="해외 구매대행과 병행수입 제품을 온라인으로 팔 때 확인할 안전인증 정보 게시를 정리했습니다. 대상 제품, KC 마크가 없는 제품, KC 마크가 있는 제품, 병행수입 제품, 상세페이지 점검을 국가기술표준원 안내 기준으로 담았습니다.",
 og_desc="생활용품·전기용품 구매대행은 제품별로 안전인증 정보를 알려야 합니다.",

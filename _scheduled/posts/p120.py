@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="kids-cafe-play-ads", num="120", cat="키즈", date="2027-11-30", read_min=6,
+slug="kids-cafe-play-ads", num="120", cat="업종별", date="2027-11-30", read_min=6,
 title="키즈카페·실내 놀이시설 온라인광고, 시작 전 확인할 5가지",
 description="키즈카페와 실내 놀이시설이 온라인광고를 시작하기 전에 확인할 5가지를 정리했습니다. 등록·검사·보험 안내, 보호자가 보는 정보, 시간과 요금, 붐비는 날, 사진 동의를 담았습니다.",
 og_desc="키즈카페 광고는 안전 정보가 가장 큰 선택 기준입니다.",

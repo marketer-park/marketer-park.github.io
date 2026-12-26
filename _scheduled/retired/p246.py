@@ -1,6 +1,6 @@
 from rel import rel
 P = dict(
-slug="ga4-session-timeout", num="246", cat="분석", date="2027-11-17", read_min=4,
+slug="ga4-session-timeout", num="246", cat="측정·분석", date="2027-11-17", read_min=4,
 title="GA4 세션이 언제 끝나는지, 세션 제한 시간 이해하기",
 description="GA4 세션의 시작과 끝, 기본 30분 제한 시간, 제한 시간을 바꿀 때 생각할 것, 광고 성과 해석에 미치는 영향을 구글 애널리틱스 고객센터 기준으로 정리했습니다.",
 og_desc="30분 동안 아무 행동이 없으면 세션이 끝나고, 다시 오면 새 세션으로 셉니다.",
