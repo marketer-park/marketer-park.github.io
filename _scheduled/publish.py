@@ -65,6 +65,8 @@ def main():
         if os.path.exists(os.path.join(REPO, 'posts', P['slug'] + '.html')):
             continue
         P['date'] = today.isoformat()
+        # 화면에 보이는 번호는 발행 순서대로 매긴다(모듈 번호는 작업용).
+        P['num'] = f"{len([f for f in os.listdir(os.path.join(REPO, 'posts')) if f.endswith('.html')]) + 1:03d}"
         print(('would publish' if dry else 'publish'), P['num'], P['slug'], P['date'])
         if not dry:
             publish(P, P['date'])
