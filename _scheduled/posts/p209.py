@@ -44,5 +44,6 @@ summary='''<ul>
 <li>카테고리는 <strong>펼쳐서 확인</strong></li>
 </ul>''',
 foot_note="검색어와 키워드 구조 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 검색어 인사이트', 'https://support.google.com/google-ads/answer/11386930?hl=ko')],
 related=rel('negative-keywords','keyword-expansion'),
 )

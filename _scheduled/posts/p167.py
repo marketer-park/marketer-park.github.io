@@ -48,5 +48,6 @@ summary='''<ul>
 <li>두 곳에서 <strong>중복 집계</strong> 피하기</li>
 </ul>''',
 foot_note="GA4와 광고 전환 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 주요 이벤트', 'https://support.google.com/analytics/answer/13965727?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

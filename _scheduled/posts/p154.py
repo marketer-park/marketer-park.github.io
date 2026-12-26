@@ -44,5 +44,6 @@ summary='''<ul>
 <li>후기·검색광고 문구도 <strong>같은 기준</strong></li>
 </ul>''',
 foot_note="건강기능식품 광고 문구 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 식품 등의 표시ㆍ광고에 관한 법률', 'https://www.law.go.kr/법령/식품등의표시ㆍ광고에관한법률')],
 related=rel('clinic-ad-pre-review','roas-structure-change'),
 )

@@ -44,5 +44,6 @@ summary='''<ul>
 <li>콜아웃은 장점, 스니펫은 <strong>목록</strong></li>
 </ul>''',
 foot_note="검색광고 애셋 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 구조화된 스니펫', 'https://support.google.com/google-ads/answer/6280012?hl=ko')],
 related=rel('keyword-expansion','powerlink-bid'),
 )

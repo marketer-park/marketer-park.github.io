@@ -55,5 +55,6 @@ summary='''<ul>
 <li>정책 경고와 결제 정보 <strong>관리</strong></li>
 </ul>''',
 foot_note="광고 계정 상태 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 계정 정지', 'https://support.google.com/google-ads/answer/9841640?hl=ko')],
 related=rel('agency-first-meeting-questions','agency-switch-checklist'),
 )

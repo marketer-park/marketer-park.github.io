@@ -44,5 +44,6 @@ summary='''<ul>
 <li>위치 그룹으로 <strong>캠페인별 조정</strong></li>
 </ul>''',
 foot_note="매장 광고 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 위치 애셋', 'https://support.google.com/google-ads/answer/2404182?hl=ko')],
 related=rel('hospital-place-search','daangn-local-ads'),
 )

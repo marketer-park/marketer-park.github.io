@@ -44,5 +44,6 @@ summary='''<ul>
 <li>위반 시 <strong>지정취소·업무정지</strong></li>
 </ul>''',
 foot_note="장기요양기관 홍보 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 노인장기요양보험법', 'https://www.law.go.kr/법령/노인장기요양보험법')],
 related=rel('daangn-local-ads','clinic-ad-pre-review'),
 )

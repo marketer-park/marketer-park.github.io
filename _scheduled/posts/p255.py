@@ -63,5 +63,6 @@ summary='''<ul>
 <li>여러 지점은 <strong>보고서 다운로드</strong>로 비교</li>
 </ul>''',
 foot_note="지역 매장 광고 점검을 함께 해 드립니다.",
+sources=[('구글 비즈니스 프로필 고객센터: 실적', 'https://support.google.com/business/answer/9918094?hl=ko')],
 related=rel('daangn-local-ads','hospital-place-search'),
 )

@@ -45,5 +45,6 @@ summary='''<ul>
 <li>그대로 베끼지 <strong>않기</strong></li>
 </ul>''',
 foot_note="경쟁 상황 점검을 함께 해 드립니다.",
+sources=[('구글 광고 투명성 센터', 'https://adstransparency.google.com/')],
 related=rel('keyword-expansion','instagram-ab-test'),
 )

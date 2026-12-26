@@ -47,5 +47,6 @@ summary='''<ul>
 <li>입찰 전에 <strong>문구·페이지·애셋</strong> 먼저</li>
 </ul>''',
 foot_note="구글 검색광고 입찰과 품질 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 광고 순위', 'https://support.google.com/google-ads/answer/1752122?hl=ko')],
 related=rel('powerlink-bid','negative-keywords'),
 )

@@ -41,5 +41,6 @@ summary='''<ul>
 <li>삽입 후 문장을 <strong>직접 읽어 보기</strong></li>
 </ul>''',
 foot_note="검색광고 문구 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 키워드 삽입', 'https://support.google.com/google-ads/answer/2454041?hl=ko')],
 related=rel('keyword-expansion','negative-keywords'),
 )

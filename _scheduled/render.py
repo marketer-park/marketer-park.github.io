@@ -40,14 +40,19 @@ def render(p, template=None):
     url = f"https://marketer-park.github.io/posts/{p['slug']}.html"
     d = date.fromisoformat(p['date'])
     sections = list(p['sections']) + [("자주 묻는 질문", None), ("정리", None)]
+    if p.get('sources'):
+        sections.append(("참고한 공식 자료", None))
     toc = ''.join(f'<li><a href="#sec-{i+1}">{esc(t)}</a></li>' for i, (t, _) in enumerate(sections))
     body = []
-    n = len(sections)
+    k = len(p['sections'])
     for i, (t, h) in enumerate(p['sections']):
         body.append(f'<h2 id="sec-{i+1}">{esc(t)}</h2>\n{h.strip()}')
     faq_html = '\n'.join(FAQ_ITEM.format(q=esc(q), a=esc(a)) for q, a in p['faq'])
-    body.append(f'<h2 id="sec-{n-1}">자주 묻는 질문</h2>\n<div style="margin-top:12px;border-top:1px solid var(--rule);">\n{faq_html}\n</div>')
-    body.append(f'<h2 id="sec-{n}">정리</h2>\n{p["summary"].strip()}')
+    body.append(f'<h2 id="sec-{k+1}">자주 묻는 질문</h2>\n<div style="margin-top:12px;border-top:1px solid var(--rule);">\n{faq_html}\n</div>')
+    body.append(f'<h2 id="sec-{k+2}">정리</h2>\n{p["summary"].strip()}')
+    if p.get('sources'):
+        items = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in p['sources'])
+        body.append(f'<h2 id="sec-{k+3}">참고한 공식 자료</h2>\n<ul>{items}</ul>\n<p style="font-size:13px;color:var(--muted);">정책과 법령은 바뀔 수 있으니 적용 전에 원문을 다시 확인하세요.</p>')
     faq_ld = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p['faq']]
     blog_ld = {
         "@context": "https://schema.org", "@type": "BlogPosting",

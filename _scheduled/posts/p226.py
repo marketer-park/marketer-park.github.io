@@ -48,5 +48,6 @@ summary='''<ul>
 <li>모바일·지역 비교부터</li>
 </ul>''',
 foot_note="GA4 보고서 읽기 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 비교', 'https://support.google.com/analytics/answer/9269518?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

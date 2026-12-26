@@ -40,5 +40,6 @@ summary='''<ul>
 <li>번호 클릭은 <strong>보조 전환</strong>으로</li>
 </ul>''',
 foot_note="전화 문의 추적 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 전화 전환 추적', 'https://support.google.com/google-ads/answer/6100664?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

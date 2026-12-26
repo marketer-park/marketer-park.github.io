@@ -44,5 +44,6 @@ summary='''<ul>
 <li>스마트 입찰의 <strong>학습 기준</strong>도 바뀜</li>
 </ul>''',
 foot_note="전환 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 전환 기간', 'https://support.google.com/google-ads/answer/3123169?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

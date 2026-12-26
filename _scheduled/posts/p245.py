@@ -46,5 +46,6 @@ summary='''<ul>
 <li>보안 문제 보고서도 <strong>함께</strong> 확인</li>
 </ul>''',
 foot_note="검색 유입 변화 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: 수동 조치 보고서', 'https://support.google.com/webmasters/answer/9044175?hl=ko')],
 related=rel('agency-performance-check','low-inquiry-diagnosis'),
 )

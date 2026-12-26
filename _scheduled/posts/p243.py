@@ -49,5 +49,6 @@ summary='''<ul>
 <li>형식은 <strong>저장 전에</strong> 결정</li>
 </ul>''',
 foot_note="광고 보고 지표 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 맞춤 열', 'https://support.google.com/google-ads/answer/3073556?hl=ko')],
 related=rel('conversion-tracking-check','agency-performance-check'),
 )

@@ -40,5 +40,6 @@ summary='''<ul>
 <li>관련 없는 검색어는 <strong>제외 키워드</strong></li>
 </ul>''',
 foot_note="실적 최대화 캠페인 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 실적 최대화 검색어 보고서', 'https://support.google.com/google-ads/answer/16327396?hl=ko')],
 related=rel('negative-keywords','pmax-when-to-scale'),
 )

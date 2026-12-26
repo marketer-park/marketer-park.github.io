@@ -44,5 +44,6 @@ summary='''<ul>
 <li><strong>테스트 버튼</strong>으로 확인</li>
 </ul>''',
 foot_note="광고 추적 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 추적', 'https://support.google.com/google-ads/answer/6076199?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

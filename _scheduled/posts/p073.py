@@ -51,5 +51,6 @@ summary='''<ul>
 <li>작게 시작해 <strong>2~4주</strong> 뒤 판단</li>
 </ul>''',
 foot_note="우리 가게에 맞는 유튜브 광고 형식을 함께 골라 드립니다.",
+sources=[('구글 애즈 고객센터: 동영상 광고 형식', 'https://support.google.com/google-ads/answer/2375464?hl=ko')],
 related=rel('budget-allocation','google-ads-promo-bidding'),
 )

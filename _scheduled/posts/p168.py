@@ -50,5 +50,6 @@ summary='''<ul>
 <li>미표시 시 <strong>과태료</strong></li>
 </ul>''',
 foot_note="쇼핑몰 광고와 페이지 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 전자상거래 등에서의 소비자보호에 관한 법률', 'https://www.law.go.kr/법령/전자상거래등에서의소비자보호에관한법률')],
 related=rel('roas-structure-change','conversion-tracking-check'),
 )

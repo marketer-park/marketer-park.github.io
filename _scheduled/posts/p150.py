@@ -40,5 +40,6 @@ summary='''<ul>
 <li>업로드는 <strong>데이터 매니저</strong> 기준</li>
 </ul>''',
 foot_note="문의부터 계약까지 추적 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 리드용 향상된 전환', 'https://support.google.com/google-ads/answer/15713840?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

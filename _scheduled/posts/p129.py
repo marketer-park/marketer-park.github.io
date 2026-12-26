@@ -50,5 +50,6 @@ summary='''<ul>
 <li>큰 제목(h1)과 제목 태그를 <strong>맞추기</strong></li>
 </ul>''',
 foot_note="홈페이지와 광고 연결 점검을 함께 해 드립니다.",
+sources=[('구글 검색 센터: 제목 링크', 'https://developers.google.com/search/docs/appearance/title-link?hl=ko'), ('구글 검색 센터: 스니펫', 'https://developers.google.com/search/docs/appearance/snippet?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

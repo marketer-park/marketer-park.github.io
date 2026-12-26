@@ -50,5 +50,6 @@ summary='''<ul>
 <li>자주·길게 쓰지 않기</li>
 </ul>''',
 foot_note="전환 추적과 자동 입찰 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 데이터 제외', 'https://support.google.com/google-ads/answer/10370710?hl=ko')],
 related=rel('conversion-tracking-check','roas-structure-change'),
 )

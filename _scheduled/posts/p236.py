@@ -52,5 +52,6 @@ summary='''<ul>
 <li>클릭률 낮은 페이지 <strong>제목 손보기</strong></li>
 </ul>''',
 foot_note="검색 노출과 광고 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: 실적 보고서', 'https://support.google.com/webmasters/answer/7576553?hl=ko')],
 related=rel('keyword-expansion','low-inquiry-diagnosis'),
 )

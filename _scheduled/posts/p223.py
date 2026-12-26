@@ -51,5 +51,6 @@ summary='''<ul>
 <li>검색은 <strong>관찰부터</strong></li>
 </ul>''',
 foot_note="타겟 조합 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 잠재고객 세그먼트', 'https://support.google.com/google-ads/answer/2497941?hl=ko')],
 related=rel('moving-cleaning-ads','interior-remodeling-ads'),
 )

@@ -61,5 +61,6 @@ summary='''<ul>
 <li>문의 이벤트 급감부터 <strong>먼저 설정</strong></li>
 </ul>''',
 foot_note="GA4 알림 설정을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 통계', 'https://support.google.com/analytics/answer/9443595?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

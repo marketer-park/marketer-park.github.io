@@ -49,5 +49,6 @@ summary='''<ul>
 <li>고칠 때까지 <strong>광고 중지</strong> 검토</li>
 </ul>''',
 foot_note="광고 방문 페이지 상태 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: 보안 문제 보고서', 'https://support.google.com/webmasters/answer/9044101?hl=ko')],
 related=rel('agency-switch-checklist','low-inquiry-diagnosis'),
 )

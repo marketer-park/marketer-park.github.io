@@ -44,5 +44,6 @@ summary='''<ul>
 <li>활성 제외는 <strong>되돌릴 수 없음</strong></li>
 </ul>''',
 foot_note="GA4 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 내부 트래픽 필터', 'https://support.google.com/analytics/answer/10104470?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

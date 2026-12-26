@@ -55,5 +55,6 @@ summary='''<ul>
 <li>수정 확인은 <strong>28일</strong></li>
 </ul>''',
 foot_note="랜딩페이지 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: Core Web Vitals 보고서', 'https://support.google.com/webmasters/answer/9205520?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

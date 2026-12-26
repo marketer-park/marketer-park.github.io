@@ -52,5 +52,6 @@ summary='''<ul>
 <li>리드는 <strong>60일 보관</strong>, 자주 받아 보기</li>
 </ul>''',
 foot_note="리드 양식 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 리드 양식 애셋', 'https://support.google.com/google-ads/answer/9423234?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

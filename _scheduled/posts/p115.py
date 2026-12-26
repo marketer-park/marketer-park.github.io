@@ -48,5 +48,6 @@ summary='''<ul>
 <li>민감 정보 암시·<strong>좁은 타겟</strong> 금지</li>
 </ul>''',
 foot_note="고객 목록 활용 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 정책: 고객 일치 정책', 'https://support.google.com/google-ads/answer/6299717?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

@@ -48,5 +48,6 @@ summary='''<ul>
 <li>지역 정보는 <strong>공식 자료</strong>로, 전망 단정 금지</li>
 </ul>''',
 foot_note="중개사무소 광고 시작 전 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 공인중개사법', 'https://www.law.go.kr/법령/공인중개사법')],
 related=rel('lawyer-ad-compliance','hospital-place-search'),
 )

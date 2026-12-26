@@ -50,5 +50,6 @@ summary='''<ul>
 <li>진료 시간·<strong>응급 여부</strong> 분명히</li>
 </ul>''',
 foot_note="동물병원 광고 시작 전 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 수의사법', 'https://www.law.go.kr/법령/수의사법')],
 related=rel('hospital-place-search','clinic-ad-pre-review'),
 )

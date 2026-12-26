@@ -45,5 +45,6 @@ summary='''<ul>
 <li>보관 기간을 <strong>늘려 두기</strong></li>
 </ul>''',
 foot_note="홈페이지 문의 흐름 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 탐색 분석', 'https://support.google.com/analytics/answer/7579450?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

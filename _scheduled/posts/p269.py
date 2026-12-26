@@ -57,5 +57,6 @@ summary='''<ul>
 <li>깊게 보려면 <strong>실적 보고서</strong></li>
 </ul>''',
 foot_note="홈페이지 검색 성과 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: 인사이트 보고서', 'https://support.google.com/webmasters/answer/16308503?hl=ko')],
 related=rel('low-inquiry-diagnosis','keyword-expansion'),
 )

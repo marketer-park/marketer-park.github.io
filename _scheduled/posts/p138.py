@@ -43,5 +43,6 @@ summary='''<ul>
 <li>협업 콘텐츠는 <strong>파트너 태그</strong></li>
 </ul>''',
 foot_note="메타 광고 업종 조건 확인을 함께 해 드립니다.",
+sources=[('메타 투명성 센터: 광고 기준', 'https://transparency.meta.com/ko-kr/policies/ad-standards/')],
 related=rel('clinic-ad-pre-review','meta-cbo-abo'),
 )

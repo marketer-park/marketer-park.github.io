@@ -56,5 +56,6 @@ summary='''<ul>
 <li>근거가 없으면 <strong>구체적인 사실</strong>로 바꿔 쓰기</li>
 </ul>''',
 foot_note="광고 문구에 고칠 표현이 있는지 함께 봐 드립니다.",
+sources=[('국가법령정보센터: 표시ㆍ광고의 공정화에 관한 법률', 'https://www.law.go.kr/법령/표시ㆍ광고의공정화에관한법률')],
 related=rel('clinic-ad-pre-review','lawyer-ad-compliance'),
 )

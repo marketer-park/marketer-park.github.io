@@ -61,5 +61,6 @@ summary='''<ul>
 <li><strong>유튜브</strong>에서만 게재</li>
 </ul>''',
 foot_note="유튜브 광고 구조 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 동영상 광고 시퀀스', 'https://support.google.com/google-ads/answer/9161595?hl=ko')],
 related=rel('budget-allocation','instagram-ab-test'),
 )

@@ -48,5 +48,6 @@ summary='''<ul>
 <li><strong>신규 고객 가치</strong>로 시작</li>
 </ul>''',
 foot_note="신규 고객 비중 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 고객 생애주기 목표', 'https://support.google.com/google-ads/answer/12080169?hl=ko')],
 related=rel('roas-structure-change','pmax-when-to-scale'),
 )

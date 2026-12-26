@@ -58,5 +58,6 @@ summary='''<ul>
 <li>고친 뒤 <strong>같은 주소로 다시</strong> 재기</li>
 </ul>''',
 foot_note="광고 페이지 속도와 문의 흐름을 함께 봐 드립니다.",
+sources=[('PageSpeed Insights 정보', 'https://developers.google.com/speed/docs/insights/v5/about?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

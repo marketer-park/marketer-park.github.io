@@ -50,5 +50,6 @@ summary='''<ul>
 <li>큰 변경 전 <strong>백업</strong></li>
 </ul>''',
 foot_note="구글 광고 계정 운영 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 구글 애즈 에디터', 'https://support.google.com/google-ads/answer/2484521?hl=ko')],
 related=rel('keyword-expansion','agency-performance-check'),
 )

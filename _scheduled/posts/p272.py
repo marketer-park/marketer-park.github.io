@@ -50,5 +50,6 @@ summary='''<ul>
 <li>광고주에게 <strong>미리 안내</strong></li>
 </ul>''',
 foot_note="광고 노출 문제 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 광고 미리보기 및 진단', 'https://support.google.com/google-ads/answer/148778?hl=ko')],
 related=rel('agency-performance-check','powerlink-bid'),
 )

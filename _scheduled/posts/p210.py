@@ -49,5 +49,6 @@ summary='''<ul>
 <li>필수 문구는 <strong>앞쪽에 고정</strong></li>
 </ul>''',
 foot_note="구글 검색광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 이미지 애셋', 'https://support.google.com/google-ads/answer/9566341?hl=ko')],
 related=rel('powerlink-bid','keyword-expansion'),
 )

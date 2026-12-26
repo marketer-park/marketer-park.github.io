@@ -44,5 +44,6 @@ summary='''<ul>
 <li>쇼핑 광고와 <strong>같은 데이터</strong></li>
 </ul>''',
 foot_note="쇼핑몰 구글 노출 점검을 함께 해 드립니다.",
+sources=[('구글 머천트 센터 고객센터: 무료 제품 목록', 'https://support.google.com/merchants/answer/13889434?hl=ko')],
 related=rel('roas-structure-change','pmax-when-to-scale'),
 )

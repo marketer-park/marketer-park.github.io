@@ -48,5 +48,6 @@ summary='''<ul>
 <li>구글이 선택한 <strong>표준 URL</strong> 확인</li>
 </ul>''',
 foot_note="홈페이지 검색 노출 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: URL 검사', 'https://support.google.com/webmasters/answer/9012289?hl=ko')],
 related=rel('low-inquiry-diagnosis','keyword-expansion'),
 )

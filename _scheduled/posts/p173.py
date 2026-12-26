@@ -43,5 +43,6 @@ summary='''<ul>
 <li>시청자에게 <strong>다시 광고</strong></li>
 </ul>''',
 foot_note="유튜브와 광고 계정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 유튜브 채널 연결', 'https://support.google.com/google-ads/answer/3063482?hl=ko')],
 related=rel('conversion-tracking-check','budget-allocation'),
 )

@@ -51,5 +51,6 @@ summary='''<ul>
 <li>기존 고객은 <strong>신규 광고에서 제외</strong></li>
 </ul>''',
 foot_note="광고 타겟과 제외 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 잠재고객 제외', 'https://support.google.com/google-ads/answer/2549058?hl=ko')],
 related=rel('kakao-brand-message','negative-keywords'),
 )

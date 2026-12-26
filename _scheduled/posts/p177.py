@@ -43,5 +43,6 @@ summary='''<ul>
 <li>큰 결정은 <strong>컴퓨터에서</strong></li>
 </ul>''',
 foot_note="광고 계정 관리 방식 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 구글 애즈 앱', 'https://support.google.com/google-ads/answer/6000265?hl=ko')],
 related=rel('agency-performance-check','budget-allocation'),
 )

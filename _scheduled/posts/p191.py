@@ -43,5 +43,6 @@ summary='''<ul>
 <li>크기 차이는 <strong>정상일 수 있음</strong></li>
 </ul>''',
 foot_note="GA4와 광고 연결 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 잠재고객 공유', 'https://support.google.com/analytics/answer/12800258?hl=ko')],
 related=rel('conversion-tracking-check','keyword-expansion'),
 )

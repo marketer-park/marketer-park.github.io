@@ -43,5 +43,6 @@ summary='''<ul>
 <li>2026.4부터 <strong>웹·리드 통합</strong> 설정</li>
 </ul>''',
 foot_note="쇼핑몰 전환 추적 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 향상된 전환', 'https://support.google.com/google-ads/answer/15712870?hl=ko')],
 related=rel('conversion-tracking-check','roas-structure-change'),
 )

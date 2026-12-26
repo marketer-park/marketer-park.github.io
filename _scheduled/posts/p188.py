@@ -41,5 +41,6 @@ summary='''<ul>
 <li>목표가 같은 캠페인만 <strong>묶기</strong></li>
 </ul>''',
 foot_note="캠페인 예산 구조 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 공유 예산', 'https://support.google.com/google-ads/answer/10487241?hl=ko')],
 related=rel('budget-allocation','pmax-when-to-scale'),
 )

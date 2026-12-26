@@ -44,5 +44,6 @@ summary='''<ul>
 <li>보내는 사람·<strong>무료 수신 거부</strong> 표시</li>
 </ul>''',
 foot_note="문자·메신저 광고까지 포함한 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 정보통신망 이용촉진 및 정보보호 등에 관한 법률', 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률')],
 related=rel('kakao-brand-message','low-inquiry-diagnosis'),
 )

@@ -49,5 +49,6 @@ summary='''<ul>
 <li>이름 규칙을 <strong>대행사와 공유</strong></li>
 </ul>''',
 foot_note="광고 계정 구조 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 라벨', 'https://support.google.com/google-ads/answer/7486653?hl=ko')],
 related=rel('agency-performance-check','keyword-expansion'),
 )

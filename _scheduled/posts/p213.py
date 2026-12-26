@@ -48,5 +48,6 @@ summary='''<ul>
 <li>데이터는 <strong>48시간 뒤</strong></li>
 </ul>''',
 foot_note="홈페이지 분석 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 서치 콘솔 연결', 'https://support.google.com/analytics/answer/10737381?hl=ko')],
 related=rel('conversion-tracking-check','keyword-expansion'),
 )

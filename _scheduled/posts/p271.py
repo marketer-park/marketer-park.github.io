@@ -57,5 +57,6 @@ summary='''<ul>
 <li>평가는 <strong>도달당 비용</strong></li>
 </ul>''',
 foot_note="유튜브 광고 목표 설정을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 동영상 도달 캠페인', 'https://support.google.com/google-ads/answer/10581234?hl=ko')],
 related=rel('budget-allocation','roas-structure-change'),
 )

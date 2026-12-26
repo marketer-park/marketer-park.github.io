@@ -43,5 +43,6 @@ summary='''<ul>
 <li>AI 닮은꼴도 <strong>분쟁 위험</strong></li>
 </ul>''',
 foot_note="광고 소재 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 부정경쟁방지 및 영업비밀보호에 관한 법률', 'https://www.law.go.kr/법령/부정경쟁방지및영업비밀보호에관한법률')],
 related=rel('instagram-ab-test','agency-performance-check'),
 )

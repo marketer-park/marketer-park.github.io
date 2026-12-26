@@ -44,5 +44,6 @@ summary='''<ul>
 <li>의료인 <strong>추천 연출</strong> 피하기</li>
 </ul>''',
 foot_note="의료기기 광고 문구 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 의료기기법', 'https://www.law.go.kr/법령/의료기기법')],
 related=rel('clinic-ad-pre-review','roas-structure-change'),
 )

@@ -55,5 +55,6 @@ summary='''<ul>
 <li>바꾼 날 <strong>기록</strong>, 대행사와 기준 공유</li>
 </ul>''',
 foot_note="GA4와 광고 전환 기준 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 기여 설정', 'https://support.google.com/analytics/answer/10597962?hl=ko')],
 related=rel('conversion-tracking-check','agency-performance-check'),
 )

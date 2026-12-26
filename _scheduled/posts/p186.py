@@ -48,5 +48,6 @@ summary='''<ul>
 <li>실행 기록을 <strong>주기적으로</strong></li>
 </ul>''',
 foot_note="광고 운영 방식 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 자동 규칙', 'https://support.google.com/google-ads/answer/2407588?hl=ko')],
 related=rel('budget-allocation','google-ads-promo-bidding'),
 )

@@ -47,5 +47,6 @@ summary='''<ul>
 <li>문의 수와 <strong>함께</strong> 판단</li>
 </ul>''',
 foot_note="광고 방문 품질 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 측정기준·측정항목', 'https://support.google.com/analytics/answer/12195621?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

@@ -45,5 +45,6 @@ summary='''<ul>
 <li>매체마다 <strong>같은 조건</strong></li>
 </ul>''',
 foot_note="광고 전반 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 직업안정법', 'https://www.law.go.kr/법령/직업안정법')],
 related=rel('daangn-local-ads','low-inquiry-diagnosis'),
 )

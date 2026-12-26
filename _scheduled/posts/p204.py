@@ -54,5 +54,6 @@ summary='''<ul>
 <li>주소에 <strong>_gl</strong> 붙는지 확인</li>
 </ul>''',
 foot_note="예약·결제 추적 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 교차 도메인 측정', 'https://support.google.com/analytics/answer/10071811?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

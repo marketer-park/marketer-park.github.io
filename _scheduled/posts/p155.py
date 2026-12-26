@@ -42,5 +42,6 @@ summary='''<ul>
 <li>수치는 <strong>실증 자료</strong>부터</li>
 </ul>''',
 foot_note="화장품 광고 문구 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 화장품법', 'https://www.law.go.kr/법령/화장품법')],
 related=rel('instagram-ab-test','roas-structure-change'),
 )

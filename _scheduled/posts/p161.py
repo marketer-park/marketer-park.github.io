@@ -42,5 +42,6 @@ summary='''<ul>
 <li>성과 좋은 대상은 <strong>따로 공략</strong></li>
 </ul>''',
 foot_note="검색 캠페인 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 타겟팅과 관찰', 'https://support.google.com/google-ads/answer/7365594?hl=ko')],
 related=rel('keyword-expansion','conversion-tracking-check'),
 )

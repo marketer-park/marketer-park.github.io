@@ -62,5 +62,6 @@ summary='''<ul>
 <li>처음엔 <strong>몇 줄로 시험</strong></li>
 </ul>''',
 foot_note="광고 계정 구조 정리를 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 대량 업로드', 'https://support.google.com/google-ads/answer/10702932?hl=ko')],
 related=rel('agency-switch-checklist','keyword-expansion'),
 )

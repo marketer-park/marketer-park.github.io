@@ -49,5 +49,6 @@ summary='''<ul>
 <li>18개월 안 열면 <strong>자동 삭제</strong></li>
 </ul>''',
 foot_note="광고 보고 방식 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 보고서 저장·예약', 'https://support.google.com/google-ads/answer/2404176?hl=ko')],
 related=rel('agency-performance-check','agency-fee'),
 )

@@ -44,5 +44,6 @@ summary='''<ul>
 <li>규칙 변경일 <strong>기록</strong></li>
 </ul>''',
 foot_note="입찰과 전환 가치 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 전환 가치 규칙', 'https://support.google.com/google-ads/answer/10518330?hl=ko')],
 related=rel('roas-structure-change','conversion-tracking-check'),
 )

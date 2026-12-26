@@ -43,5 +43,6 @@ summary='''<ul>
 <li>예산 분리가 필요하면 <strong>캠페인 분리</strong></li>
 </ul>''',
 foot_note="외국인 손님 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 언어 타겟팅', 'https://support.google.com/google-ads/answer/1722078?hl=ko')],
 related=rel('keyword-expansion','daangn-local-ads'),
 )

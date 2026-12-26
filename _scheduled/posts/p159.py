@@ -45,5 +45,6 @@ summary='''<ul>
 <li>바꾼 뒤엔 <strong>몇 주 비교</strong></li>
 </ul>''',
 foot_note="입찰 전략 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 입찰 전략', 'https://support.google.com/google-ads/answer/2472725?hl=ko')],
 related=rel('conversion-tracking-check','powerlink-bid'),
 )

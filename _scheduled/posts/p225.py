@@ -54,5 +54,6 @@ summary='''<ul>
 <li>방문 페이지와 <strong>같은 행사</strong>로</li>
 </ul>''',
 foot_note="행사 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 프로모션 애셋', 'https://support.google.com/google-ads/answer/7367521?hl=ko')],
 related=rel('google-ads-promo-bidding','powerlink-bid'),
 )

@@ -47,5 +47,6 @@ summary='''<ul>
 <li>정기적으로 <strong>올리기</strong></li>
 </ul>''',
 foot_note="쇼핑몰 전환 데이터 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 전환 조정', 'https://support.google.com/google-ads/answer/7686447?hl=ko')],
 related=rel('conversion-tracking-check','roas-structure-change'),
 )

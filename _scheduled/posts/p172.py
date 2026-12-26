@@ -47,5 +47,6 @@ summary='''<ul>
 <li>SNS는 <strong>매체 정책</strong>도 함께</li>
 </ul>''',
 foot_note="주류 관련 광고 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 국민건강증진법', 'https://www.law.go.kr/법령/국민건강증진법')],
 related=rel('daangn-local-ads','instagram-ab-test'),
 )

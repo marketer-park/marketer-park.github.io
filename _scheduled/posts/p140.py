@@ -49,5 +49,6 @@ summary='''<ul>
 <li>회원 사진·정보는 <strong>쓰지 않기</strong></li>
 </ul>''',
 foot_note="결혼정보회사 광고 시작 전 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 결혼중개업의 관리에 관한 법률', 'https://www.law.go.kr/법령/결혼중개업의관리에관한법률')],
 related=rel('lawyer-ad-compliance','clinic-ad-pre-review'),
 )

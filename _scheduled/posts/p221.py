@@ -52,5 +52,6 @@ summary='''<ul>
 <li>PMax는 <strong>신호로</strong> 넣기</li>
 </ul>''',
 foot_note="유튜브·디스플레이 타겟 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 맞춤 세그먼트', 'https://support.google.com/google-ads/answer/9805516?hl=ko')],
 related=rel('keyword-expansion','interior-remodeling-ads'),
 )

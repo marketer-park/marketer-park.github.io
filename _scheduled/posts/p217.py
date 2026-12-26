@@ -48,5 +48,6 @@ summary='''<ul>
 <li>미리보기 후 <strong>게시</strong>, 중복 설치 주의</li>
 </ul>''',
 foot_note="태그 설치 점검을 함께 해 드립니다.",
+sources=[('구글 태그 관리자 고객센터: 태그·트리거·변수', 'https://support.google.com/tagmanager/answer/6103657?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

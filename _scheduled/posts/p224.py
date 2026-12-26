@@ -49,5 +49,6 @@ summary='''<ul>
 <li>시스템 주석은 <strong>읽기 전용</strong></li>
 </ul>''',
 foot_note="성과 기록과 분석 방식 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 주석', 'https://support.google.com/analytics/answer/15884203?hl=ko')],
 related=rel('agency-performance-check','low-inquiry-diagnosis'),
 )

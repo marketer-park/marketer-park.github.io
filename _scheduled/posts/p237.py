@@ -48,5 +48,6 @@ summary='''<ul>
 <li>담기↑ 구매↓ = <strong>결제 단계</strong> 점검</li>
 </ul>''',
 foot_note="쇼핑몰 광고와 GA4 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 전자상거래 구매', 'https://support.google.com/analytics/answer/12924131?hl=ko')],
 related=rel('roas-structure-change','conversion-tracking-check'),
 )

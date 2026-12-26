@@ -45,5 +45,6 @@ summary='''<ul>
 <li>세션 많고 문의 적은 페이지 <strong>먼저 고치기</strong></li>
 </ul>''',
 foot_note="광고 방문 페이지 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 방문 페이지 보고서', 'https://support.google.com/analytics/answer/12931766?hl=ko')],
 related=rel('low-inquiry-diagnosis','conversion-tracking-check'),
 )

@@ -42,5 +42,6 @@ summary='''<ul>
 <li>자연+광고 <strong>성과 함께</strong> 보기</li>
 </ul>''',
 foot_note="유튜버 협찬과 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 크리에이터 파트너십', 'https://support.google.com/google-ads/answer/15471603?hl=ko')],
 related=rel('instagram-ab-test','budget-allocation'),
 )

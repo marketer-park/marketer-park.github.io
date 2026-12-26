@@ -48,5 +48,6 @@ summary='''<ul>
 <li>정확한 분석은 <strong>획득 보고서</strong></li>
 </ul>''',
 foot_note="광고 측정 상태 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 실시간 보고서', 'https://support.google.com/analytics/answer/9271392?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

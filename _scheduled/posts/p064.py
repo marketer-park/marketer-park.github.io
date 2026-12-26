@@ -54,5 +54,6 @@ summary='''<ul>
 <li>남긴 뒤 <strong>언제 연락하는지</strong> 안내</li>
 </ul>''',
 foot_note="문의 양식과 들어오는 페이지를 함께 점검해 드립니다.",
+sources=[('국가법령정보센터: 개인정보 보호법', 'https://www.law.go.kr/법령/개인정보보호법')],
 related=rel('low-inquiry-diagnosis','kakao-brand-message'),
 )

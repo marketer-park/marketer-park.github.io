@@ -48,5 +48,6 @@ summary='''<ul>
 <li>고친 뒤 <strong>수정 결과 확인</strong>(약 2주)</li>
 </ul>''',
 foot_note="홈페이지 검색 노출 점검을 함께 해 드립니다.",
+sources=[('서치 콘솔 고객센터: 페이지 색인 생성 보고서', 'https://support.google.com/webmasters/answer/7440203?hl=ko')],
 related=rel('low-inquiry-diagnosis','keyword-expansion'),
 )

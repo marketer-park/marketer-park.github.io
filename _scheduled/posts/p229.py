@@ -50,5 +50,6 @@ summary='''<ul>
 <li>채널 예산은 <strong>직접 못 정함</strong></li>
 </ul>''',
 foot_note="실적 최대화 캠페인 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 채널 성과 보고서', 'https://support.google.com/google-ads/answer/16260130?hl=ko')],
 related=rel('pmax-when-to-scale','roas-structure-change'),
 )

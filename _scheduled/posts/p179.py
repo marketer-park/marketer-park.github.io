@@ -40,5 +40,6 @@ summary='''<ul>
 <li>조건부 지원은 <strong>조건 함께</strong></li>
 </ul>''',
 foot_note="가맹점 모집 광고 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 가맹사업거래의 공정화에 관한 법률', 'https://www.law.go.kr/법령/가맹사업거래의공정화에관한법률')],
 related=rel('low-inquiry-diagnosis','budget-allocation'),
 )

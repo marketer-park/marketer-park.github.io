@@ -43,5 +43,6 @@ summary='''<ul>
 <li><strong>14일 청약철회</strong> 설명</li>
 </ul>''',
 foot_note="상조 서비스 광고 시작 전 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 할부거래에 관한 법률', 'https://www.law.go.kr/법령/할부거래에관한법률')],
 related=rel('low-inquiry-diagnosis','budget-allocation'),
 )

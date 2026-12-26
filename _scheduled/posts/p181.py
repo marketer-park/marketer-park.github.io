@@ -44,5 +44,6 @@ summary='''<ul>
 <li>배달앱은 <strong>플랫폼 안내</strong> 확인</li>
 </ul>''',
 foot_note="농산물 온라인 판매 광고 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 농수산물의 원산지 표시 등에 관한 법률', 'https://www.law.go.kr/법령/농수산물의원산지표시등에관한법률')],
 related=rel('daangn-local-ads','roas-structure-change'),
 )

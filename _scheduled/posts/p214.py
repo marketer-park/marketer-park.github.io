@@ -49,5 +49,6 @@ summary='''<ul>
 <li>제안은 <strong>확인 후</strong> 적용</li>
 </ul>''',
 foot_note="광고 예산 계획 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 실적 플래너', 'https://support.google.com/google-ads/answer/9230124?hl=ko')],
 related=rel('budget-allocation','pmax-when-to-scale'),
 )

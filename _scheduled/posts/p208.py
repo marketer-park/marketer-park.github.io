@@ -53,5 +53,6 @@ summary='''<ul>
 <li>추가 개정안은 <strong>시행 여부</strong> 확인</li>
 </ul>''',
 foot_note="아이 용품 쇼핑몰 광고 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 어린이제품 안전 특별법', 'https://www.law.go.kr/법령/어린이제품안전특별법')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

@@ -46,5 +46,6 @@ summary='''<ul>
 <li>병행수입은 <strong>제조·수입업자명</strong>까지</li>
 </ul>''',
 foot_note="쇼핑몰 광고와 상세페이지 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 전기용품 및 생활용품 안전관리법', 'https://www.law.go.kr/법령/전기용품및생활용품안전관리법')],
 related=rel('roas-structure-change','conversion-tracking-check'),
 )

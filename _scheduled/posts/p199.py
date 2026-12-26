@@ -44,5 +44,6 @@ summary='''<ul>
 <li>광고를 눌러 <strong>사이트 오류</strong> 확인</li>
 </ul>''',
 foot_note="광고 추적 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 자동 태그', 'https://support.google.com/google-ads/answer/3095550?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

@@ -43,5 +43,6 @@ summary='''<ul>
 <li>가짜 마감은 <strong>금물</strong></li>
 </ul>''',
 foot_note="행사 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 카운트다운', 'https://support.google.com/google-ads/answer/6193743?hl=ko')],
 related=rel('google-ads-promo-bidding','keyword-expansion'),
 )

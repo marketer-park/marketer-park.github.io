@@ -62,5 +62,6 @@ summary='''<ul>
 <li>새 서비스 시작 전 <strong>막힌 검색어</strong> 확인</li>
 </ul>''',
 foot_note="검색어와 제외 키워드 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 계정 단위 제외 키워드', 'https://support.google.com/google-ads/answer/11396330?hl=ko')],
 related=rel('negative-keywords','keyword-expansion'),
 )

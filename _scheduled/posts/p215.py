@@ -51,5 +51,6 @@ summary='''<ul>
 <li>홈페이지 정보 <strong>최신으로</strong></li>
 </ul>''',
 foot_note="구글 광고 시작 방식 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 스마트 캠페인', 'https://support.google.com/google-ads/answer/7652860?hl=ko')],
 related=rel('keyword-expansion','hospital-place-search'),
 )

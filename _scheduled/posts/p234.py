@@ -50,5 +50,6 @@ summary='''<ul>
 <li>지난 데이터엔 <strong>적용 안 됨</strong></li>
 </ul>''',
 foot_note="문의 전환 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: 이벤트 만들기', 'https://support.google.com/analytics/answer/10085872?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )

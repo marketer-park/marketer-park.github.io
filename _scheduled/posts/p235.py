@@ -49,5 +49,6 @@ summary='''<ul>
 <li>P-MAX는 <strong>브랜드 가이드라인</strong>에서</li>
 </ul>''',
 foot_note="광고 애셋 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 비즈니스 정보', 'https://support.google.com/google-ads/answer/12497613?hl=ko')],
 related=rel('pmax-when-to-scale','powerlink-bid'),
 )

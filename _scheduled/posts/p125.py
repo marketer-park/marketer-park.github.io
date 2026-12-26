@@ -44,5 +44,6 @@ summary='''<ul>
 <li>사용한 소재의 <strong>출처 기록</strong> 남기기</li>
 </ul>''',
 foot_note="광고 소재 제작 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 저작권법', 'https://www.law.go.kr/법령/저작권법')],
 related=rel('instagram-ab-test','clinic-ad-pre-review'),
 )

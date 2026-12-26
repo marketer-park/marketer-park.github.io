@@ -44,5 +44,6 @@ summary='''<ul>
 <li>표시는 <strong>보장되지 않음</strong></li>
 </ul>''',
 foot_note="홈페이지와 광고 점검을 함께 해 드립니다.",
+sources=[('구글 검색 센터: LocalBusiness 구조화 데이터', 'https://developers.google.com/search/docs/appearance/structured-data/local-business?hl=ko')],
 related=rel('hospital-place-search','daangn-local-ads'),
 )

@@ -52,5 +52,6 @@ summary='''<ul>
 <li>노출이 적으면 <strong>고르게</strong> 나갈 수 있음</li>
 </ul>''',
 foot_note="검색광고 소재 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 광고 순환', 'https://support.google.com/google-ads/answer/112876?hl=ko')],
 related=rel('instagram-ab-test','powerlink-bid'),
 )

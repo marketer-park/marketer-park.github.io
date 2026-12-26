@@ -44,5 +44,6 @@ summary='''<ul>
 <li>디자인 통제는 <strong>직접 만든 광고</strong>로</li>
 </ul>''',
 foot_note="디스플레이 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 반응형 디스플레이 광고', 'https://support.google.com/google-ads/answer/6363750?hl=ko')],
 related=rel('instagram-ab-test','budget-allocation'),
 )

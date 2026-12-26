@@ -38,5 +38,6 @@ summary='''<ul>
 <li>해지는 <strong>가입만큼 쉽게</strong></li>
 </ul>''',
 foot_note="광고와 결제 화면 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 전자상거래 등에서의 소비자보호에 관한 법률', 'https://www.law.go.kr/법령/전자상거래등에서의소비자보호에관한법률')],
 related=rel('roas-structure-change','low-inquiry-diagnosis'),
 )

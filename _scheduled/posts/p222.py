@@ -48,5 +48,6 @@ summary='''<ul>
 <li>낮춘 뒤 <strong>문의 수</strong>와 비교</li>
 </ul>''',
 foot_note="리타게팅 광고 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 게재빈도', 'https://support.google.com/google-ads/answer/6034106?hl=ko')],
 related=rel('meta-cbo-abo','low-inquiry-diagnosis'),
 )

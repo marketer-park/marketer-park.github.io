@@ -43,5 +43,6 @@ summary='''<ul>
 <li>먼저 <strong>우리 브랜드 키워드</strong> 지키기</li>
 </ul>''',
 foot_note="브랜드 키워드 점검을 함께 해 드립니다.",
+sources=[('구글 광고 정책: 상표', 'https://support.google.com/adspolicy/answer/6118?hl=ko')],
 related=rel('keyword-expansion','powerlink-bid'),
 )

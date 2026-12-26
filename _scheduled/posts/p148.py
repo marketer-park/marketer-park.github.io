@@ -49,5 +49,6 @@ summary='''<ul>
 <li>정리는 <strong>한 캠페인씩</strong></li>
 </ul>''',
 foot_note="계정 구조 점검을 함께 해 드립니다.",
+sources=[('구글 애즈 고객센터: 계정 구성', 'https://support.google.com/google-ads/answer/1704396?hl=ko')],
 related=rel('keyword-expansion','budget-allocation'),
 )

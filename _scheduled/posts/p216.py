@@ -52,5 +52,6 @@ summary='''<ul>
 <li>전화번호·링크는 <strong>확인된 것만</strong></li>
 </ul>''',
 foot_note="지역 마케팅 점검을 함께 해 드립니다.",
+sources=[('구글 비즈니스 프로필 고객센터: 게시물', 'https://support.google.com/business/answer/7342169?hl=ko')],
 related=rel('daangn-local-ads','hospital-place-search'),
 )

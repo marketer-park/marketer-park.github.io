@@ -47,5 +47,6 @@ summary='''<ul>
 <li>문의 양식 보호와 <strong>전환 추적 정리</strong>도 함께</li>
 </ul>''',
 foot_note="클릭이 이상하게 늘었을 때 원인을 함께 확인해 드립니다.",
+sources=[('구글 애즈 고객센터: IP 주소 제외', 'https://support.google.com/google-ads/answer/2456098?hl=ko')],
 related=rel('negative-keywords','conversion-tracking-check'),
 )

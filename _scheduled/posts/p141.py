@@ -44,5 +44,6 @@ summary='''<ul>
 <li><strong>예약·취소 기준</strong> 예약 전에</li>
 </ul>''',
 foot_note="캠핑장 광고 시작 전 점검을 함께 해 드립니다.",
+sources=[('국가법령정보센터: 관광진흥법', 'https://www.law.go.kr/법령/관광진흥법')],
 related=rel('daangn-local-ads','budget-allocation'),
 )

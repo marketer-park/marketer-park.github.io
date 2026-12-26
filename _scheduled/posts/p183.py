@@ -43,5 +43,6 @@ summary='''<ul>
 <li>인증 후 <strong>이름·위치 공개</strong></li>
 </ul>''',
 foot_note="광고 계정 상태 점검을 함께 해 드립니다.",
+sources=[('구글 광고 정책: 광고주 인증', 'https://support.google.com/adspolicy/answer/9703665?hl=ko')],
 related=rel('agency-switch-checklist','agency-performance-check'),
 )

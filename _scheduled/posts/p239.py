@@ -50,5 +50,6 @@ summary='''<ul>
 <li>동의 배너는 <strong>update 명령</strong></li>
 </ul>''',
 foot_note="GA4 설정 점검을 함께 해 드립니다.",
+sources=[('구글 애널리틱스 고객센터: (not set)', 'https://support.google.com/analytics/answer/13504892?hl=ko')],
 related=rel('conversion-tracking-check','low-inquiry-diagnosis'),
 )
